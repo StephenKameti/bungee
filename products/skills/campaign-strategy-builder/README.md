@@ -19,7 +19,7 @@ Board ready campaign strategy documents for any market: situation, audience, thr
 * Turn this research deck into a creative brief
 
 ## Markets
-Name the market in your request and the skill builds everything local from it: casting, places, language, channels, prices and cultural dates. To make a market permanent, copy `references/markets/TEMPLATE.md` inside the skill, fill it in, and save it as `references/markets/<your-market>.md`. The East Africa module is included as a worked example.
+Name the market in your request and the skill builds everything local from it: casting, places, language, channels, prices and cultural dates. To make a market permanent, copy `references/markets/TEMPLATE.md` inside the skill, fill it in, and save it as `references/markets/<your-market>.md`. The East Africa module, with Kenya and Uganda in depth, is included as a worked example. A module is the starting layer: the skill still researches anything it leaves out for your country and city. After a market built from research, the skill offers to save it as a new module.
 
 ## Getting the best results
 * Attach whatever you have: brief, deck, logo, pack shots, reference images. The skill reads them.

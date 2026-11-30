@@ -1,6 +1,7 @@
 ---
 market: <Market name, e.g. Mexico, Indonesia, Nigeria, Poland, Brazil>
 primary_reference: <The single city or reference point this file is written from, plus a note on how far it should be trusted to represent the wider market>
+countries: <Every country this file covers, separated by commas. The skill matches the brief's country against this list>
 ---
 
 # Market Module: <Market name>
