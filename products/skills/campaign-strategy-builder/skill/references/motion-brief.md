@@ -17,7 +17,7 @@ The brief is the film on paper. If the shot list is right, any competent builder
    - *Hybrid:* generated or shot plates with type and graphics animated on top.
 4. **Assets.** The approved master still, logo file, pack shots, fonts, footage, music if supplied. Real assets only. Never redraw a logo, a pack or a product screen.
 5. **Shot list on the beat grid** (the core of the brief, section 2).
-6. **Sound.** Music direction (supplied track, or original: tempo, mood, key), a sound effect for each key action, voiceover script if any (about 2.5 words per second, approved before timing the picture), mix target: about -14 LUFS integrated, true peak at or below -1.5 dBFS, a clean musical ending.
+6. **Sound.** Music direction (supplied track, or original: tempo, mood, key), a sound effect for each key action, voiceover script if any (about 2.5 words per second, approved before timing the picture), mix target: about minus 14 LUFS integrated, true peak at or below minus 1.5 dBFS, a clean musical ending.
 7. **Text on screen.** Every line in the market's language from the market layer, with an English gloss where the reader needs one. Design for sound off: the film must make sense muted.
 8. **Lockup and poster frame.** The last settled frame, and the single frame that should be the thumbnail.
 

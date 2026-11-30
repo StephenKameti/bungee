@@ -8,13 +8,13 @@ description: |
 
 ## Market layer (do this first)
 
-Before Step 1, establish the market or markets this campaign is for. Everything local, audience reading, media landscape and channel weights, retail reality, price points and currency, language for the copy suite, casting and photography direction, the cultural calendar, and regulatory notes such as alcohol or health claim rules, derives from the stated market. Never default to a generic international placeholder.
+Before Step 1, establish the market or markets this campaign is for. Everything local, audience reading, media landscape and channel weights, retail reality, price points and currency, language for the copy suite, casting and photography direction, the cultural calendar (including the major sporting tournaments the market plays in or hosts), and regulatory notes such as alcohol or health claim rules, derives from the stated market. Never default to a generic international placeholder.
 
 If the brief does not state a market, ask one question to confirm it, unless the user has already stated their own home market earlier in the conversation, in which case use that without asking again.
 
-Once the market is known, look in `references/markets/` for the module whose `market` or `primary_reference` front matter covers it (for example `east-africa.md` covers Kenya, Uganda, Tanzania, Zambia and Rwanda). For a brief spanning two markets, write every local line separately for each. If a file exists, load it and use it as the source of audience, language, media, retail, casting and regulatory detail for the whole document. If no file exists, build the local specificity directly from the brief and from research into that market's audience, media landscape, retail environment, regulatory environment and cultural calendar, never generic filler.
+Once the market is known, look in `references/markets/` for the module whose `market`, `primary_reference` or `countries` front matter covers it (for example `east-africa.md` covers Kenya, Uganda, Tanzania and Rwanda, with only brief notes for Zambia, which must be researched in full). For a brief spanning two markets, write every local line separately for each. Treat regions inside one country that differ in dialect, climate or calendar (for example northern and southern Vietnam) the same way for copy registers, casting and timing. If a file exists, load it as the starting layer and use its notes for the named country. Research whatever it does not cover for that country and city: neighbourhoods, the media and radio language split, retail words, the current year's cultural dates and the category's regulation. Never carry one country's place names, slang or channel words into another. If no file exists, build the local specificity directly from the brief and from research into that market's audience, media landscape, retail environment, regulatory environment and cultural calendar, never generic filler.
 
-`references/markets/east-africa.md` is supplied as a worked market module, written from Kenya as its fullest reference. `references/markets/TEMPLATE.md` is a blank copy for building a new one.
+`references/markets/east-africa.md` is supplied as a worked market module, written from Kenya as its fullest reference. `references/markets/TEMPLATE.md` is a blank copy for building a new one. After a research built run, offer once to save the local layer as a new module from TEMPLATE.md. Make this offer in your reply, never inside the strategy document.
 
 ## Core Mandate
 
@@ -33,7 +33,7 @@ Read everything provided before asking. Extract from any uploaded brief, deck, r
 2. **Campaign objective**, what behaviour must change and in whom
 3. **Target audience**, or instruct the Audience Persona Builder skill to run first
 4. **Market**, country, city, language context, resolved in the market layer above before continuing
-5. **Mandatories**, legal, regulatory, brand guidelines, claims restrictions. Before writing copy, turn them into a banned word list and an approved claims list in every language and register the copy will use (for example interest, returns, profit, loan, tax, or the word for savings where the licence forbids it), and route every rate, reward or protection claim to the approved list
+5. **Mandatories**, legal, regulatory, brand guidelines, claims restrictions. Before writing copy, turn them into a banned word list and an approved claims list in every language and register the copy will use (for example interest, returns, profit, loan, tax, or the word for savings where the licence forbids it), and route every rate, reward or protection claim to the approved list. If an approved claim is supplied in one language only, run it word for word in that language everywhere and list a local rendering as an assumption for compliance. If it is supplied in two languages whose meanings differ (for example a comparative in one and an absolute in the other), list that as an assumption and run each wording only in its own language
 6. **Budget tier**, production level (ATL-capable / digital-first / activation-led)
 7. **Campaign window**, seasonal, always-on, event-linked (e.g. a major sporting tournament, a national holiday, a religious observance)
 
@@ -41,12 +41,12 @@ If the user says to proceed without an answer, list each gap as a numbered line 
 
 ### Inferred Defaults (apply once the market is known, unless overridden)
 - **Market**: as resolved in the market layer, never defaulted to any single region
-- **Languages**: the brief's mandated first language, else English or the market's business language, as master, plus a local language adaptation and a youth or street register variant for youth where the market has one, per the market module
+- **Languages**: the brief's mandated first language, else English or the market's business language, as master, plus a local language adaptation and a youth or street register variant for youth where the market has one, per the market module or the market research where no module exists
 - **Document language**: the language the user writes in; consumer copy follows the brief's language mandate
 - **Media mix**: TV + OOH + Digital Social + Radio + Activation (adjust for budget tier and the market's actual media landscape)
 - **Campaign architecture**: Single platform with 3 to 4 creative territories
 - **Copy standard**: Award-submission quality, global award show level ambition
-- **Casting**: Talent and setting authentic to the stated market, non-stock-photo aesthetic, cast by context per the market module
+- **Casting**: Talent and setting authentic to the stated market, non-stock-photo aesthetic, cast by context per the market module or the market research where no module exists
 - **Document format**: Board-ready, suitable for client presentation, EXCOM pitch, or award submission
 
 ---
@@ -97,7 +97,7 @@ For each tier: demographics, local neighbourhood or regional context from the ma
 
 **If the Audience Persona Builder skill has already been run**, pull from its output and synthesise: do not repeat in full. Write the 2-sentence strategic read per tier and move on.
 
-**If no audience has been defined**, run a condensed version: Who / Where in the market / What moves them / What the brand must prove to them.
+**If no audience has been defined**, run a condensed version for every tier: Who / Where in the market / Media behaviour / Purchase trigger / What moves them / What the brand must prove to them.
 
 ---
 
@@ -123,9 +123,9 @@ ONE LINE BRIEF INSIGHT: "[Single sentence. Quotable. Creatively triggering. This
 WHY THIS INSIGHT WORKS: [2 to 3 sentences. Strategic rationale, why this truth is true for Tier 1, relevant for Tier 2, and exploitable across media.]
 ```
 
-Develop three candidate insights in this format, recommend one, and give one line on why each of the other two loses. Carry only the recommended insight into Sections 4 to 9.
+Develop three candidates. Give each its INSIGHT and ONE LINE BRIEF INSIGHT; give the recommended one WHY THIS INSIGHT WORKS, and each of the others one line headed WHY IT LOSES. Carry only the recommended insight into Sections 4 to 9.
 
-**Standard:** The one-line brief insight should be able to generate 10 different creative executions. If it only unlocks one, it is not the insight: it is the idea.
+**Standard:** The one-line brief insight should be able to generate 10 different creative executions. If it only unlocks one, it is not the insight: it is the idea. The insight's moment must be one where this product is bought or used. If the insight lives in a ritual the product is not part of (for example ordering a made to order drink, for a bottled one), say so and say how the plan brings the product into that moment, in a line headed THE MOMENT after WHY THIS INSIGHT WORKS.
 
 ---
 
@@ -170,7 +170,7 @@ consumer feel. Be specific, describe an actual execution, not just a concept dir
 HERO EXECUTION: [Describe the single strongest piece of creative in this territory, 
 TVC, OOH, activation, or social. Include scene/visual direction, copy line, and cast note.]
 
-COPY LINE(S): [1 to 3 lines. In the master language: the brief's mandated first language, else the market's business language. Then the local language adaptation. Youth or street register variant if youth targeted, where the market has one.]
+COPY LINE(S): [1 to 3 lines, plus one line for each region the market layer splits out. In the master language: the brief's mandated first language, else the market's business language. Then the local language adaptation. Skip it where the master is already in that language (see the board ready formatting rules). Youth or street register variant if youth targeted, where the market has one.]
 
 BEST FOR: [Which media channel and which audience tier this territory is strongest in.]
 
@@ -189,16 +189,16 @@ land in the stated market that it might not land elsewhere.]
 ```
 CAMPAIGN LINE: [the master language, as set by the brief's language mandate]
 LOCAL LANGUAGE ADAPTATION: [not a translation, a cultural rewrite into the market's dominant local language; skip it where the master is already in that language]
-YOUTH OR STREET REGISTER VARIANT: [youth-register version, where the market has one]
+YOUTH OR STREET REGISTER VARIANT: [youth-register version, only where the audience includes youth and the market has one]
 ```
 
 **Per medium: standard copy elements:**
 
-Write copy only for the channels the brief opens. When TV is closed, write the 30 s structure as the hero online film. Channels with no block below (in app, CRM, messaging communities, activation signage) get the closest block and the same tone rules.
+Write copy only for the channels the brief opens. When TV is closed, write the 30 s structure as the hero online film. Channels with no block below (in app, CRM, messaging communities, activation signage) get the closest block and the same tone rules. Leave out MESSAGING APP SHARE when messaging is not opened, and say so in one line.
 
 **OOH / Billboard:**
 ```
-Headline: [Max 7 words. Works as a standalone sentence in a 2-second read.]
+Headline: [Max 7 words. Regional and register variants keep the same limit. In a language written one syllable at a time, such as Vietnamese, count each syllable as a word. Works as a standalone sentence in a 2-second read.]
 Body copy: [Optional. Max 10 words if present.]
 Super/lockup: [Product name + campaign line]
 Local language adaptation of headline:
@@ -213,7 +213,7 @@ SUPER: [On-screen text at close]
 END FRAME: [Product shot + campaign line + logo]
 CAST NOTE: [Who is in this ad and why]
 ```
-When the hero film is chosen for production, expand it into a full motion brief (`references/motion-brief.md`): the 30 s structure becomes a 15 bar shot list on a 120 BPM beat grid, with the end frame on a downbeat.
+For every moving hero execution, expand the film into a full motion brief (`references/motion-brief.md`): the 30 s structure becomes a 15 bar shot list on a 120 BPM beat grid, with the end frame on a downbeat. Place the brief in the appendix after the sign off (Output Format item 6).
 
 **Radio (30s):**
 ```
@@ -238,6 +238,7 @@ MESSAGING APP SHARE: [For group buy / community group share, brief, direct, shar
 - Every line should work spoken aloud, if it reads awkwardly spoken, rewrite it
 - Local language copy is a cultural rewrite, not a translation, the feeling must be the same, the words need not be
 - Youth or street register copy requires authentic register, not tokenistic, not condescending
+- No scripted customer story presented as real. Before launch, write it as a dramatisation or as a presenter's prompt; real stories run only with consent.
 
 ---
 
@@ -258,21 +259,24 @@ Budget: [amount and share of the total]
 ```
 
 **Channel set: use the channels the brief opens; with no list, start from this FMCG set and adjust to the market's actual media landscape:**
-- TV (free-to-air channels, name the market's actual broadcasters)
+- TV (free-to-air channels, described by type, reach and language, such as national, regional or language stations, never by name)
 - Radio (business-language adult contemporary, mass-market local-language stations, youth and vernacular stations, per the market module)
-- OOH (the market's major arterial roads, city centre, and neighbourhood-level boards, named from the market layer)
+- OOH (the market's major arterial roads, city centre, and neighbourhood-level boards, with the roads and places named from the market layer)
 - Digital Social (short video platforms, image-led platforms, community platforms, by audience tier)
 - Messaging app (group seeding, community group networks)
 - Activation / BTL (neighbourhood, supermarket, market, school)
 - Influencer / earned media partnership
+
+Name places, roads and public bodies. Describe platforms, broadcasters, retailers, telecoms and payment services by type.
 
 **Adjust channel set for:**
 - Youth campaigns: add the market's leading short video and video-sharing platforms, neighbourhood activations, school gate
 - Premium/luxury: replace mass radio with podcast, add experiential
 - Behaviour change: add community health workers, relevant religious or civic institutions, school curriculum
 - Financial services and apps: add in app, CRM, referral, and agent or community networks
+- Any CRM, messaging group or referral list: check the market's data protection rules for opt in
 
-Close the map with a budget table that sums to the brief's budget, a funnel from reach to the objective's number with the ratio assumed at each stage and the cost per objective unit, and a phasing plan across the campaign window with dated cultural moments.
+Close the map with a budget table that sums to the brief's budget, a funnel from reach to the objective's number with the ratio assumed at each stage and the cost per objective unit, and a phasing plan across the campaign window with dated cultural moments. Give one funnel per objective number. Define the objective unit in the assumptions (for example whether a redeemed free sample counts as trial) and count every source the same way. Count reach as unique incremental reach per channel. For a repeat purchase objective, add a retention stage and the last date a new customer can start and still qualify. If the brief does not say whether the budget is all in, treat it as all in and list that as an assumption. Size any percentage objective against a stated universe, and turn a distribution target into an outlet ramp by date whose sources add up. When the budget is all in, put production, research and fees on their own lines. State the currency and the exchange rate used, and make channel KPIs add up to the funnel.
 
 ---
 
@@ -300,13 +304,14 @@ CASTING DIRECTION: [Who is in this campaign, demographics, tone, authenticity no
 LOCATION: [Named locations from the stated market, not "urban setting"]
 PALETTE: [Brand colours, hex codes, from the client's guidelines. If none were supplied, propose a campaign palette, label it proposed, and name the category colours to avoid]
 PHOTOGRAPHY STYLE: [Photorealistic / editorial / documentary / stylised]
-CAMPAIGN CONSTRAINT FLAGS:
+CAMPAIGN CONSTRAINT FLAGS: Tick each flag that applies, mark the others 'not applicable', and add any flag the brief or market calls for. Before marking any flag not applicable, check it against the campaign window: for the tournament flag, list the year's major tournaments the market plays in or hosts, and put any that fall inside the window into the phasing.
   - [ ] No national flags / jerseys if a sports tournament applies
   - [ ] Election period: no party colours, candidate imagery or rally footage
   - [ ] Vehicles: talent rides or drives legally (helmet on, no phone in hand while moving)
+  - [ ] Regulated or hazardous goods in shot (fuel, cylinders, medicines): handled as the law requires
   - [ ] Claims compliance (check with legal before lockup)
   - [ ] Child safety protocols if minors featured
-  - [ ] Supers / disclaimers required
+  - [ ] Supers and disclaimers required, including promotion terms (dates, participating outlets, stock limits, and any registration the market requires) on every execution that carries a sampling or offer mechanic
 ```
 
 ---
@@ -340,11 +345,12 @@ NEXT STEPS:
 
 ### Full document delivery
 When building the complete strategy:
-1. Title page: Brand / Campaign name / Date / Prepared by [Agency or author name; ask once, in the same message as every other missing input]
-2. All 9 sections in sequence, each with a clear heading
-3. Strategic sign-off as the final page
-4. Append: Deck conversion note, how many slides this strategy translates to and which sections map to which slides
-5. Append: Motion briefs for the moving hero executions, one per film, after the sign off
+1. Title page: Brand / Campaign name / Date / Prepared by [Agency or author name; ask once, in the same message as every other missing input]. If the user says to proceed without it, write 'Prepared by: to be confirmed' and list it in Assumptions to confirm. Never invent a byline.
+2. Claims control: the banned word list and the approved claims list from Step 1, straight after the title page.
+3. All 9 sections in sequence, each with a clear heading
+4. Strategic sign-off as the final page
+5. Append: Deck conversion note, how many slides this strategy translates to and which sections map to which slides
+6. Append: Motion briefs for the moving hero executions, one per film, after the sign off
 
 ### Partial delivery
 When the user requests a single section (e.g. "write the insight" or "give me the creative territories"):
@@ -361,10 +367,10 @@ When the user pushes back ("too safe", "too corporate", "more local"), keep the 
 ### Board-ready formatting rules
 - Each section starts on its own clear heading
 - No bullet lists in narrative sections (Situation Analysis, Insight, Platform Rationale, Sign Off)
-- Bullet/structured format only for Copy Suite, Channel Map, and Mandatories
+- Structured fields and short lists are fine in the audience tiers, tone of voice, territory copy lines, the copy suite, the channel map, the executions list and the mandatories.
 - Copy lines always presented in the brief's mandated language order (for example Swahili first, English second); with no mandate, `Business language / Local language adaptation / Youth or street register (if applicable)`. Where the business and local language are the same, write the master natively, skip the adaptation, and add an English gloss when the reader needs one.
 - Bold the one-line brief insight and the campaign line, always
-- Every section ends with a one-line strategic implication for the creative team
+- Sections 1 to 9 and the claims control page each end with a one-line strategic implication for the creative team
 
 ---
 
@@ -376,14 +382,17 @@ Before finalising, verify:
 - [ ] Three candidate insights developed, one recommended, a line on why each of the others loses
 - [ ] One-line brief insight can unlock 10 different executions
 - [ ] Campaign platform name and line are distinct, not interchangeable
+- [ ] The hero idea is not the category's or the season's stock trope (for example nosy relatives at the new year table); if it is, the document says what makes this version new.
 - [ ] 3 to 4 creative territories feel like siblings, not duplicates
 - [ ] Every copy line works spoken aloud
+- [ ] No consumer line opens with the brand name (headline, caption, sleeve, sticker, script), apart from the sign off and the lockup.
 - [ ] Local language copy is a cultural rewrite, not a word-for-word translation
 - [ ] Youth or street register variant is authentic to the market's own register, where the market has one
 - [ ] Every consumer line checked against the banned word list in every language and register used
 - [ ] Channel map assigns a specific role and KPI to each channel
 - [ ] Budget table sums to the brief's budget and the funnel reaches the objective's number
 - [ ] Hero executions include production complexity and award potential notes
+- [ ] Every constraint flag checked against the window, with any major tournament the market plays in or hosts in the phasing
 - [ ] Every moving hero execution has a motion brief with a beat grid shot list, readable holds and the end frame on a downbeat
 - [ ] Strategic sign-off reads like an award submission opener
 - [ ] No generic strategy-speak ("leverage synergies", "holistic approach", "360-degree campaign")
