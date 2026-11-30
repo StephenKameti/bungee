@@ -2,6 +2,16 @@
 
 Newest first. One entry per check in.
 
+## Mon 30 Nov 2026
+
+- Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Thursday. No store emails in Gmail. PLAN.md is still waiting, so CC2 to CC12 stay on hold, and so does this week's CC11.
+- This is week 8 (30 Nov to 6 Dec). Week 8 set to In progress in the roadmap; week 7 stays Slipped. Today the Black Friday offer and the Moments early bird lapse unused.
+- Option A is still open but tight: Gumroad set up by Fri 4 Dec, go or no go Sat 5 Dec, 18:00, launch Tue 8 Dec. Both `launch/dec-8` and `launch/jan-12` checked against today's main: both merge cleanly. If you say nothing by Sat 5 Dec, A is off and B (Tue 12 Jan) is the plan.
+- Today's Monday post (`ops/launch/monday-posts/2026-11-30.md`) ends in a store link that does not exist. Hold it.
+- December pack retest: Campaign Strategy Builder, run blind by a fresh runner who had not seen the October fixes, on two new invented briefs: Mát, a less sugar barley tea in Hanoi and Ho Chi Minh City, and Tondo, a cooking gas refill service in Kampala. First runs 62 and 64 of 66. The big find: the East Africa module was Kenya content dressed as East Africa, so Uganda got Kenyan words and radio. Fixed: Uganda now sits beside Kenya in every part of the module (neighbourhoods, Luganda and the Kampala street register, radio, roads, holidays, permits, savings groups), and the skill treats any module as a starting layer and researches the rest. Twenty five more fixes in SKILL.md: brand free channel names, insight must live where the product is bought, promotion terms, funnels per objective, syllable counts for Vietnamese headlines. Reruns 63 and 65 of 66, both held back by one miss (a football tournament inside each window), now fixed with a second round of 13 small edits. Results in `ops/tests/campaign-strategy-builder/2026-11-30/`. Zips rebuilt. Merged to main.
+- Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+- Next: Thursday, a third blind run of both briefs to prove the round two fixes. Merge A or B the moment you pick. CC2 the day PLAN.md is approved.
+
 ## Thu 26 Nov 2026
 
 - Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Monday. No store emails in Gmail. PLAN.md is still waiting, so CC2 to CC12 stay on hold.
