@@ -2,6 +2,14 @@
 
 Newest first. One entry per check in.
 
+## Thu 3 Dec 2026
+
+- Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Monday. No store emails in Gmail, only a Gumroad promo. PLAN.md is still waiting, so CC2 to CC12 stay on hold, and so does this week's CC11. Week 8 stays In progress in the roadmap.
+- Option A still needs Gumroad set up by tomorrow, Fri 4 Dec. Go or no go Sat 5 Dec, 18:00. If you say nothing, A is off and B (launch Tue 12 Jan) is the plan. Both `launch/dec-8` and `launch/jan-12` checked against today's main: both merge cleanly.
+- Campaign Strategy Builder, third blind run of both December briefs by fresh runners, scored by a separate reviewer. Every round two fix landed: both runs found the football tournament in their window and phased it, no builder note in the document, the objective counted one way, a retention stage for Tondo. Tondo (Kampala): Yes, a creative director would send it unchanged. Mát (Hanoi and Ho Chi Minh City): No, by three small edits. Four fixes applied: sign off in the present tense with no invented results, typed on text and two language supers held long enough, a module update offer, a slot for regional copy variants. Results in `ops/tests/campaign-strategy-builder/2026-12-03/`. Zips rebuilt. Merged to main.
+- Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+- Next: Monday, merge A or B the moment you pick. CC2 the day PLAN.md is approved. Retest another pack in December.
+
 ## Mon 30 Nov 2026
 
 - Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Thursday. No store emails in Gmail. PLAN.md is still waiting, so CC2 to CC12 stay on hold, and so does this week's CC11.
