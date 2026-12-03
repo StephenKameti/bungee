@@ -40,7 +40,7 @@ One row per change. Time it to the beat, not to a stopwatch.
 
 - **Hook in the first 2 seconds:** the problem in about five words of big type, or the single most striking image from the route.
 - **Something new every 2 to 4 seconds.** No dead frame. A slow push on the final hold so the lockup is never frozen.
-- **Readability:** a short label needs about 0.8 s settled; a sentence about 0.3 s per word, never under 1.2 s. Pace comes from motion and cuts, never from pulling text early.
+- **Readability:** a short label needs about 0.8 s settled; a sentence about 0.3 s per word, never under 1.2 s. Text that types on is settled only when its last word lands. A super in two languages counts the words of both lines. Pace comes from motion and cuts, never from pulling text early.
 - **Type minimums** at 1080 px on the short side: headline 84 px, supporting 44 px. Safe area 80 px from the sides, 100 px top and bottom. Check it at 360 px wide, the size of a phone feed.
 - **One timeline, every format:** keep the key content inside the central square, or restack side by side elements vertically for 9:16.
 - **Beat locking:** the big moments (reveal, payoff, logo) land on downbeats; small sequential events on consecutive beats. Each sound effect lands on the frame its motion starts.

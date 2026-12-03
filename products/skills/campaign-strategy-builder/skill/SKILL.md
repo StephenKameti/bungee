@@ -14,7 +14,7 @@ If the brief does not state a market, ask one question to confirm it, unless the
 
 Once the market is known, look in `references/markets/` for the module whose `market`, `primary_reference` or `countries` front matter covers it (for example `east-africa.md` covers Kenya, Uganda, Tanzania and Rwanda, with only brief notes for Zambia, which must be researched in full). For a brief spanning two markets, write every local line separately for each. Treat regions inside one country that differ in dialect, climate or calendar (for example northern and southern Vietnam) the same way for copy registers, casting and timing. If a file exists, load it as the starting layer and use its notes for the named country. Research whatever it does not cover for that country and city: neighbourhoods, the media and radio language split, retail words, the current year's cultural dates and the category's regulation. Never carry one country's place names, slang or channel words into another. If no file exists, build the local specificity directly from the brief and from research into that market's audience, media landscape, retail environment, regulatory environment and cultural calendar, never generic filler.
 
-`references/markets/east-africa.md` is supplied as a worked market module, written from Kenya as its fullest reference. `references/markets/TEMPLATE.md` is a blank copy for building a new one. After a research built run, offer once to save the local layer as a new module from TEMPLATE.md. Make this offer in your reply, never inside the strategy document.
+`references/markets/east-africa.md` is supplied as a worked market module, written from Kenya as its fullest reference. `references/markets/TEMPLATE.md` is a blank copy for building a new one. After a research built run, offer once to save the local layer as a new module from TEMPLATE.md. When a module was loaded and research filled gaps in it, offer once instead to add those facts to that module. Make this offer in your reply, never inside the strategy document.
 
 ## Core Mandate
 
@@ -189,7 +189,8 @@ land in the stated market that it might not land elsewhere.]
 ```
 CAMPAIGN LINE: [the master language, as set by the brief's language mandate]
 LOCAL LANGUAGE ADAPTATION: [not a translation, a cultural rewrite into the market's dominant local language; skip it where the master is already in that language]
-YOUTH OR STREET REGISTER VARIANT: [youth-register version, only where the audience includes youth and the market has one]
+REGIONAL VARIANTS: [one line per region the market layer splits out; leave out where it splits none]
+YOUTH OR STREET REGISTER VARIANT: [youth register version, only where the audience includes youth and the market has one]
 ```
 
 **Per medium: standard copy elements:**
@@ -324,7 +325,7 @@ CAMPAIGN CONSTRAINT FLAGS: Tick each flag that applies, mark the others 'not app
 THE CAMPAIGN IN ONE PARAGRAPH:
 [5 to 6 sentences. What this campaign is. Who it speaks to. What it says. 
 How it says it. What behaviour it changes. Written as the opening paragraph 
-of an award submission, compelling, specific, proud.]
+of an award submission, compelling, specific, proud. Write it in the present tense, as the plan: state targets as targets, never as results the campaign has not yet achieved.]
 
 THE BRIEF INSIGHT (REPEATED):
 ["[One-line insight]"]
@@ -394,6 +395,6 @@ Before finalising, verify:
 - [ ] Hero executions include production complexity and award potential notes
 - [ ] Every constraint flag checked against the window, with any major tournament the market plays in or hosts in the phasing
 - [ ] Every moving hero execution has a motion brief with a beat grid shot list, readable holds and the end frame on a downbeat
-- [ ] Strategic sign-off reads like an award submission opener
+- [ ] Strategic sign off reads like an award submission opener, in the present tense, with no invented results
 - [ ] No generic strategy-speak ("leverage synergies", "holistic approach", "360-degree campaign")
 - [ ] No stock-photo casting divorced from the stated market in any visual direction note
