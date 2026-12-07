@@ -8,8 +8,8 @@ Board ready campaign strategy documents for any market: situation, audience, thr
 * `LICENSE.txt`: your licence
 
 ## Install (2 minutes)
-1. Open Claude and go to your Skills settings (skills work on every Claude plan, Free included, with code execution and file creation on; newer layouts call it Create and edit files).
-2. Upload `campaign-strategy-builder.zip`.
+1. In Claude, turn on code execution and file creation under Settings, then Capabilities (newer layouts call it Create and edit files). Skills work on every Claude plan, Free included.
+2. Go to Customize, then Skills. Tap +, choose Create skill, then Upload a skill, and pick `campaign-strategy-builder.zip`. Check its toggle is on.
 3. Start a new chat. The skill switches on by itself when your request matches.
 
 ## Try it with
