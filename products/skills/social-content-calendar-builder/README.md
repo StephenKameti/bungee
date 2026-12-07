@@ -8,8 +8,8 @@ Complete monthly social calendars for any brand in any market: pillars, platform
 * `LICENSE.txt`: your licence
 
 ## Install (2 minutes)
-1. Open Claude and go to your Skills settings (skills work on every Claude plan, Free included, with code execution and file creation on; newer layouts call it Create and edit files).
-2. Upload `social-content-calendar-builder.zip`.
+1. In Claude, turn on code execution and file creation under Settings, then Capabilities (newer layouts call it Create and edit files). Skills work on every Claude plan, Free included.
+2. Go to Customize, then Skills. Tap +, choose Create skill, then Upload a skill, and pick `social-content-calendar-builder.zip`. Check its toggle is on.
 3. Start a new chat. The skill switches on by itself when your request matches.
 
 ## Try it with
