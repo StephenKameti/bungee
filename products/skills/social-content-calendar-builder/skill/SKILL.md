@@ -16,6 +16,8 @@ Once the market is known, look for `references/markets/<market>.md`. If a file e
 
 `references/markets/east-africa.md` and `references/markets/east-africa-calendar.md` are supplied as a worked market module. `references/markets/TEMPLATE.md` is a blank copy for building a new one.
 
+A module is a starting layer, never the whole answer. Use what it says for the country it names. For a country it lists only in outline, or not at all, research the rest the same way as a market with no module: the year's dates, places, language lines, pay rhythm and sensitive dates. Never carry one country's lines, tags or places into another.
+
 ---
 
 ## Core Mandate
@@ -36,7 +38,7 @@ Read the brief or conversation before asking. Extract what you can, then request
 3. **Primary platform(s)**, by type: short video platform, photo and stories feed platform, community feed platform, messaging broadcast, professional network, plus any platform the market module flags as locally dominant
 4. **Audience**, who follows this account (default: the target market's urban adults 22 to 40, refined by the market module)
 5. **Campaign or content theme**, any active campaign the calendar should serve
-6. **Posting frequency**, how many posts per week (default: 3 per week on anchor days)
+6. **Posting frequency**, how many posts per week (default: 3 per week on anchor days). A post is one idea on one date. It may run on several platforms, each with its own caption, and still counts once. A story or a messaging broadcast attached to a post does not count as another post. A week joined to a part week (Step 2) adds a post for each extra anchor day it holds.
 7. **Mandatories**, any legal, brand, or product claims restrictions
 8. **Prices, offers and brand facts**, prices in local currency, offer dates, stock, history, prizes and service promises. Use only what the brief gives. Where a post needs one that is missing, write a marked placeholder such as TSh [price, to confirm] and list it under Open items. Never invent a sell out, an anniversary, a delivery time or a prize.
 
@@ -45,14 +47,17 @@ Read the brief or conversation before asking. Extract what you can, then request
 - **Optimal posting times**: morning commute, lunch break, evening commute or post-work scroll, timed to the market's own working day (the market module gives specific local times where one exists)
 - **Language**: the market's primary language, plus any code-switch or slang register the market module or brief calls for
 - **Cultural context**: this market's public holidays, sporting events, and neighbourhood-level or community-level social rhythms, baked in
-- **Image generation approach**: use an image model suited to photorealistic people and lifestyle scenes, a separate one suited to product and flat-lay work, and a separate one suited to cinematic or editorial imagery, matched to what the user's own stack supports
+- **Image generation approach**: use an image model suited to photorealistic people and lifestyle scenes, a separate one suited to product and flat lay work, and a separate one suited to cinematic or editorial imagery, matched to what the user's own stack supports. When the stack is unknown, name the tool by type in every prompt and list the stack under Open items
+- **Deliverable language**: captions, story text, text on screen and broadcasts are in the market's language and register. Every other field (theme, visual direction, motion beats, notes, open items) is in the client's working language, the language the brief is written in. Where the two differ, put a one line gloss under each caption, story and broadcast, marked not for posting
 - **Hashtag strategy**: the count set per platform in Step 5, a mix of brand hashtag, category hashtag, and this market's own cultural hashtags
 
 ---
 
 ## Step 2: Content Architecture
 
-Every calendar is built on the 4-Pillar model. Assign each post a pillar before writing. No more than 40% of posts in any single pillar.
+Every calendar is built on the 4-Pillar model. Assign each post a pillar before writing.
+
+Three hard rules: Pillar 1 at most 30% of posts, no pillar above 40%, and at least 1 community post a week. The brand type table below is a target to get close to, not a rule. When they clash, the hard rules win: round Pillar 1 down, and take the spare slots from the pillar furthest over its target. At 3 posts a week the weekly community post alone puts Community near 33%, which is correct.
 
 Weeks run Monday to Sunday. A part week of three days or fewer at either end of the month joins the week next to it.
 
@@ -87,12 +92,14 @@ Apply this every month before writing any posts. Cultural moments are mandatory 
 
 Load the moments file for the markets in the brief: global moments plus the market's own moments. Start from `references/global-cultural-moments.md` for the moments that recur across many markets in some form (new year, a romantic or gifting occasion, international women's day, a major spring holiday period, a labour or workers day, a mother's or father's day equivalent, a major national day, a major faith or harvest calendar date, a year-end shopping event, the year-end holiday season). Then layer in `references/markets/<market>.md` for that market's own fixed dates, sporting anchors, monthly rhythms and weekly moments. Where a market module exists, its dates and framing take precedence over the generic dataset, since exact dates, moveable dates, and local weight all vary by market. A module never lists every date: always check the target month for the moveable faith and lunar dates in the global file, and for the country's own dates when the module covers it only in outline.
 
-Sensitive moments, remembrance days, disaster anniversaries, election dates, protest anniversaries, are always a rule, not a suggestion: no promotional content on those dates in that market. Check the market module and the brief for these dates before scheduling, and when in doubt, ask or research rather than guess.
+Sensitive moments, remembrance days, disaster anniversaries, election dates, protest anniversaries, are always a rule, not a suggestion: no promotional content on those dates in that market. A national date applies across the market. A regional date applies when the calendar's cities sit in that region; elsewhere note it in the overview, keep that day's post free of price pushes and jokes about the event, and do not make it a quiet day. Check the market module and the brief for these dates before scheduling, and when in doubt, ask or research rather than guess.
 
-**Quiet days.** On a sensitive date, or a day of worship the market keeps solemn (Good Friday, a remembrance day, a national day of mourning), post nothing promotional and pause paid posts. Either leave the day silent or post one plain line with no product, no CTA and no hashtags, and move the anchor slot to the nearest suitable day. The anchor day and CTA rules do not apply to a quiet day. Show it in the calendar as a quiet day, so nobody fills the gap.
+**Quiet days.** On a sensitive date, or a day of worship the market keeps solemn (Good Friday, a remembrance day, a national day of mourning), post nothing promotional and pause paid posts. Either leave the day silent or post one plain line with no product, no CTA and no hashtags, and move the anchor slot to the nearest suitable day. The anchor day and CTA rules do not apply to a quiet day. When the quiet day is not an anchor day, no slot moves; still pause paid posts and broadcasts that day. Show it in the calendar as a quiet day, so nobody fills the gap.
 
-### Example: East Africa (Kenya)
-See `references/markets/east-africa.md` for the full fixed annual moments list, monthly social rhythms, sporting anchors and hashtag sets, and `references/markets/east-africa-calendar.md` for the month-by-month content angles and arcs.
+**A faith month against the brief's theme.** When Ramadan or Lent falls in the month, keep the brief's theme and let the faith month shape tone and timing: where the fasting audience is a large share of the city, add posts at or after the evening meal and keep daytime eating content out of anything aimed at them; where it is a minority, keep the month's rhythm and add at least one post for the moment. Never drop the theme without asking.
+
+### Example: East Africa (Kenya and Uganda)
+See `references/markets/east-africa.md` for the full fixed annual moments list, monthly social rhythms, sporting anchors and hashtag sets, and `references/markets/east-africa-calendar.md` for the month by month content angles and arcs, with a Uganda month guide at its end. For any other East African country, take what the module gives and research the rest.
 
 ### Example: a second market
 The same mechanism applies everywhere the content changes. In Mexico City, fixed annual moments would include Independence Day (Sep 16), Day of the Dead (Nov 1 to 2), a Christmas-to-Epiphany season running through Jan 6, and Mother's Day on a fixed date (May 10) rather than a moveable Sunday. In Manila, they would include a different independence date, a strong pre-Christmas season starting as early as September, and typhoon-season sensitivities that a Nairobi or Mexico City calendar would never need to flag. Fixed dates, moveable dates, monthly rhythm, sporting anchors, and sensitive dates repeat as a structure in every market; only the content is local.
@@ -118,9 +125,14 @@ cultural moment if relevant.]
 
 VISUAL DIRECTION:
 [A full standalone image prompt, pasteable on its own: ratio in words,
-shot type, subject, place, season and time of day, light, the feed
-look palette written out with hex, the text zone as a percent of the
-frame, and the tool. Never "as post 3" or "same scene".]
+shot type, subject, place, season and time of day, this scene's own
+light, the feed look palette written out with hex, the feed look
+grade, the text zone as a percent of the frame, and the tool. Never
+"as post 3" or "same scene".]
+[A carousel gets one full prompt for each photographic frame; frames
+that are type only get a design spec in words with the hex values.
+A broadcast image is either a named crop of this post's own asset or
+its own full prompt.]
 [Specify: with text overlay OR no text overlay, both options if relevant]
 [The real pack and logo are placed in design. In the prompt a pack is
 a plain shape in the brand colours with a smooth blank label panel
@@ -131,16 +143,20 @@ FORMAT: [Feed post / Short video / Story / Carousel, with specs if short video/C
 CTA: [What action the post drives, comment / share / visit link / message / tag]
 ```
 
-**Every short video, story or animated post also carries a compact motion brief** (the full method is in `references/motion-brief.md`):
+**Every short video, moving story or animated post also carries a compact motion brief** (the full method is in `references/motion-brief.md`):
 
 ```
-MOTION: [length] s · [9:16 master, other ratios] · [tempo] BPM · route [code drawn / image to video / live action / edit]
+MOTION: [length] s · [9:16 master, other ratios] · [tempo] BPM, or "set by the chosen track" for trending audio · route [code drawn / image to video / live action / edit]
 HOOK ON SCREEN (0 to 2 s): [the words or image that stop the scroll]
-BEATS: 4 to 8 rows of  bar.beat | what changes | text on screen and hold
+BEATS: 4 to 8 rows of  bar.beat | what changes | text on screen, from and to in seconds
 SOUND: [trending audio slot, original track or voiceover line] + the key sound effect
 SOUND OFF TEST: [what a muted viewer understands]
 POSTER FRAME: [time in seconds]
+BUILD FIRST: [one line: which element to make first and why]
+CHECK BEFORE FINAL: [the three things most likely to break]
 ```
+
+Every hold meets the readability law in `references/motion-brief.md` (about 0.3 s per word, never under 1.2 s for a sentence) and ends before the next line arrives, unless the two are stacked as one layout. A story of static frames with stickers and no movement needs no motion brief: give each frame's text, sticker and length instead.
 
 ---
 
@@ -150,6 +166,8 @@ Apply these format rules per platform type. Never write the same caption for eve
 
 Word counts are English words. Languages that fold more meaning into a word or are written without spaces (Korean, Japanese, Chinese, Thai, Swahili and others) match the length of the English gloss, not the literal count. Short, punchy and emotive beats long: every caption earns each line.
 
+Hashtags follow how people in the market type them. Dropping accents is fine where the word survives, but never strip a mark that turns it into another word (in Spanish, año without its ñ reads as a rude word). Spell each tag one way all month.
+
 ### Photo and stories feed platform
 ```
 Length: 40 to 120 words for feed posts. One storytelling post a
@@ -157,8 +175,9 @@ Length: 40 to 120 words for feed posts. One storytelling post a
         Stories: 3 to 5 words max visible text.
 Opener: First line must be a scroll-stopper, no "We are excited to..."
 Structure: Hook → Story or context → CTA → Hashtags (last line)
-Hashtag count: 8 to 12. Mix: brand (1), campaign (1 to 2), category (2 to 3),
-               market cultural (2 to 4)
+Hashtag count: 8 to 12, also for a short video posted here. Mix: brand (1),
+               campaign (1 to 2), category (2 to 3), market cultural (2 to 4).
+               None on stories.
 Language: Match brand register, formal for upper income tiers,
           the market's mass-market inflected language for broad reach,
           youth code-switch register for youth-first brands
@@ -204,6 +223,14 @@ Tone: Most conversational of all platforms. "Hey, just wanted to let
 CTA: Direct, "Reply to order", "Tap the link", "Call us on..."
 Timing: Send in the market's own morning or early-evening window,
         tied to local work rhythms. Never send late evening.
+To the trade: When the list is the brand's own stockists or retailers,
+      write as the brand's rep to a business owner: the market's
+      respectful form of address (formal you where the language has
+      one), a greeting that does not assume gender, one stock or shelf
+      action, a reply to order CTA, and a placeholder for the rep's
+      name. Never promise a delivery day or time the brief does not
+      give. A trade broadcast is not a post and does not count toward
+      posting frequency.
 ```
 
 ### Professional network (for B2B / institutional clients)
@@ -248,7 +275,7 @@ These rules apply across all platforms and all brands:
 ### Deliver as a full monthly calendar
 
 Structure:
-1. **Calendar overview**, brand, month, platform(s), total post count, pillar split, key cultural moments flagged, quiet days, dates still to confirm, and the feed look: four or five hex colours (from the brand, or proposed and marked proposed), one light and grade, one type zone rule. Every visual prompt writes the feed look out in full, so the month hangs together as one grid
+1. **Calendar overview**, brand, month, platform(s), total post count, pillar split, key cultural moments flagged, quiet days, dates still to confirm, and the feed look: four or five hex colours (from the brand, or proposed and marked proposed), one grade (colour, contrast, grain and skin tone, with no light source and no time of day in it), one type zone rule. Every visual prompt writes the feed look out in full, so the month hangs together as one grid, and states its own scene light, so a dusk, lamp lit or midday scene never contradicts the grade
 2. **Week-by-week breakdown**, each week as a section with its cultural context note
 3. **Per-post entries**, all six components, every post
 4. **Hashtag master list**, brand hashtags + category hashtags + this market's own cultural hashtags to rotate
@@ -277,21 +304,23 @@ Before finalising, verify every post has:
 - [ ] Caption written in full, not a summary or placeholder
 - [ ] Caption does not open with brand name, "We are excited", or a hashtag
 - [ ] Local-language captions are a cultural rewrite, not a translation
-- [ ] Visual direction is a full standalone prompt with the feed look hex palette, and any pack has a blank label panel
+- [ ] Visual direction is a full standalone prompt with the feed look hex palette and grade, its own scene light, and any pack has a blank label panel
 - [ ] No invented price, offer, history, prize or promise; placeholders listed under Open items
 - [ ] Posting time specified
 - [ ] CTA included, except on a quiet day
 - [ ] This market's cultural moment anchors used for all relevant dates, moveable faith dates checked, sensitive dates avoided and quiet days marked
 - [ ] Platform-specific format applied (short video vs feed, length, hashtag count)
-- [ ] Every short video, story or animated post has a compact motion brief, with the hook on screen in the first 2 seconds and a sound off test
+- [ ] Every short video, moving story or animated post has a compact motion brief, with the hook on screen in the first 2 seconds, a sound off test, Build first and Check before final, and no hold that is too short or overlaps the next line
+- [ ] Captions and on screen text in the market's language; every other field in the client's working language, with a gloss where they differ
+- [ ] Post count counts each post once, whatever its platforms; broadcasts counted apart
 - [ ] At least 1 community post per week
-- [ ] No more than 30% of posts in Pillar 1
+- [ ] No more than 30% of posts in Pillar 1 and no pillar above 40%; the brand type row is a target
 
 ---
 
 ## Reference Files
 
 - `references/global-cultural-moments.md`, the base layer of moments that recur across many markets, to be combined with a market module, never used alone.
-- `references/markets/east-africa.md` and `references/markets/east-africa-calendar.md`, a worked market module for Kenya and wider East Africa: fixed annual moments, monthly social rhythms, weekly moments, sporting anchors, hashtag sets, local-language caption rules, and month-by-month content angles.
+- `references/markets/east-africa.md` and `references/markets/east-africa-calendar.md`, a worked market module for Kenya, with Uganda written in alongside it, and wider East Africa: fixed annual moments, monthly social rhythms, weekly moments, sporting anchors, hashtag sets, local language caption rules, and month by month content angles.
 - `references/markets/TEMPLATE.md`, a blank copy for building a new market module.
 - `references/motion-brief.md`, the motion brief method for short video, story and animated posts: beat grid shot list, readability law, format presets.
