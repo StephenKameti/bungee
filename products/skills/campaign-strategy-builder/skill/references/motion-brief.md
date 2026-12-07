@@ -17,7 +17,7 @@ The brief is the film on paper. If the shot list is right, any competent builder
    - *Hybrid:* generated or shot plates with type and graphics animated on top.
 4. **Assets.** The approved master still, logo file, pack shots, fonts, footage, music if supplied. Real assets only. Never redraw a logo, a pack or a product screen.
 5. **Shot list on the beat grid** (the core of the brief, section 2).
-6. **Sound.** Music direction (supplied track, or original: tempo, mood, key), a sound effect for each key action, voiceover script if any (about 2.5 words per second, approved before timing the picture), mix target: about -14 LUFS integrated, true peak at or below -1.5 dBFS, a clean musical ending.
+6. **Sound.** Music direction (supplied track, or original: tempo, mood, key), a sound effect for each key action, voiceover script if any (about 2.5 words per second, approved before timing the picture), mix target: about minus 14 LUFS integrated, true peak at or below minus 1.5 dBFS, a clean musical ending.
 7. **Text on screen.** Every line in the market's language from the market layer, with an English gloss where the reader needs one. Design for sound off: the film must make sense muted.
 8. **Lockup and poster frame.** The last settled frame, and the single frame that should be the thumbnail.
 
@@ -40,7 +40,7 @@ One row per change. Time it to the beat, not to a stopwatch.
 
 - **Hook in the first 2 seconds:** the problem in about five words of big type, or the single most striking image from the route.
 - **Something new every 2 to 4 seconds.** No dead frame. A slow push on the final hold so the lockup is never frozen.
-- **Readability:** a short label needs about 0.8 s settled; a sentence about 0.3 s per word, never under 1.2 s. Pace comes from motion and cuts, never from pulling text early.
+- **Readability:** a short label needs about 0.8 s settled; a sentence about 0.3 s per word, never under 1.2 s. Text that types on is settled only when its last word lands. A super in two languages counts the words of both lines. Pace comes from motion and cuts, never from pulling text early.
 - **Type minimums** at 1080 px on the short side: headline 84 px, supporting 44 px. Safe area 80 px from the sides, 100 px top and bottom. Check it at 360 px wide, the size of a phone feed.
 - **One timeline, every format:** keep the key content inside the central square, or restack side by side elements vertically for 9:16.
 - **Beat locking:** the big moments (reveal, payoff, logo) land on downbeats; small sequential events on consecutive beats. Each sound effect lands on the frame its motion starts.

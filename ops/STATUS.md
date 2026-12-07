@@ -2,6 +2,33 @@
 
 Newest first. One entry per check in.
 
+## Thu 3 Dec 2026
+
+- Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Monday. No store emails in Gmail, only a Gumroad promo. PLAN.md is still waiting, so CC2 to CC12 stay on hold, and so does this week's CC11. Week 8 stays In progress in the roadmap.
+- Option A still needs Gumroad set up by tomorrow, Fri 4 Dec. Go or no go Sat 5 Dec, 18:00. If you say nothing, A is off and B (launch Tue 12 Jan) is the plan. Both `launch/dec-8` and `launch/jan-12` checked against today's main: both merge cleanly.
+- Campaign Strategy Builder, third blind run of both December briefs by fresh runners, scored by a separate reviewer. Every round two fix landed: both runs found the football tournament in their window and phased it, no builder note in the document, the objective counted one way, a retention stage for Tondo. Tondo (Kampala): Yes, a creative director would send it unchanged. Mát (Hanoi and Ho Chi Minh City): No, by three small edits. Four fixes applied: sign off in the present tense with no invented results, typed on text and two language supers held long enough, a module update offer, a slot for regional copy variants. Results in `ops/tests/campaign-strategy-builder/2026-12-03/`. Zips rebuilt. Merged to main.
+- Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+- Next: Monday, merge A or B the moment you pick. CC2 the day PLAN.md is approved. Retest another pack in December.
+
+## Mon 30 Nov 2026
+
+- Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Thursday. No store emails in Gmail. PLAN.md is still waiting, so CC2 to CC12 stay on hold, and so does this week's CC11.
+- This is week 8 (30 Nov to 6 Dec). Week 8 set to In progress in the roadmap; week 7 stays Slipped. Today the Black Friday offer and the Moments early bird lapse unused.
+- Option A is still open but tight: Gumroad set up by Fri 4 Dec, go or no go Sat 5 Dec, 18:00, launch Tue 8 Dec. Both `launch/dec-8` and `launch/jan-12` checked against today's main: both merge cleanly. If you say nothing by Sat 5 Dec, A is off and B (Tue 12 Jan) is the plan.
+- Today's Monday post (`ops/launch/monday-posts/2026-11-30.md`) ends in a store link that does not exist. Hold it.
+- December pack retest: Campaign Strategy Builder, run blind by a fresh runner who had not seen the October fixes, on two new invented briefs: Mát, a less sugar barley tea in Hanoi and Ho Chi Minh City, and Tondo, a cooking gas refill service in Kampala. First runs 62 and 64 of 66. The big find: the East Africa module was Kenya content dressed as East Africa, so Uganda got Kenyan words and radio. Fixed: Uganda now sits beside Kenya in every part of the module (neighbourhoods, Luganda and the Kampala street register, radio, roads, holidays, permits, savings groups), and the skill treats any module as a starting layer and researches the rest. Twenty five more fixes in SKILL.md: brand free channel names, insight must live where the product is bought, promotion terms, funnels per objective, syllable counts for Vietnamese headlines. Reruns 63 and 65 of 66, both held back by one miss (a football tournament inside each window), now fixed with a second round of 13 small edits. Results in `ops/tests/campaign-strategy-builder/2026-11-30/`. Zips rebuilt. Merged to main.
+- Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+- Next: Thursday, a third blind run of both briefs to prove the round two fixes. Merge A or B the moment you pick. CC2 the day PLAN.md is approved.
+
+## Thu 26 Nov 2026
+
+- Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Monday. No store emails in Gmail. PLAN.md is still waiting, so CC2 to CC12 stay on hold.
+- The Tue 24 Nov go or no go passed with no store, so Fri 27 Nov is off and `launch/black-friday-27-nov` is retired. The Black Friday offer and the Moments early bird lapse on 30 Nov. Week 7 set to Slipped in the roadmap.
+- Built option B so both choices are ready: branch `launch/jan-12` (launch Tue 12 Jan on Gumroad, Moments USD 29 for launch week 12 to 18 Jan, store set up by Fri 8 Jan). Not merged. `launch/dec-8` (option A) checked against today's main. Both merge cleanly and pass the site and posts checks. Notes in `ops/store/SETUP.md` and `ops/store/AFTER-27-NOV.md`.
+- Fixed the Monday posts: four posts had an empty hook line, and the 30 Nov post led with a date its own angle says to sit out. Posts now never lead with either, keep trademarked names out of the angle, and the checker flags an empty hook. 30 Nov is now a short restraint post; 8 Mar leads with Mother's Day and 19 Apr with Father's Day. Merged to main.
+- Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+- Next: Monday, merge A or B the moment you pick. A needs Gumroad by Fri 4 Dec. CC2 the day PLAN.md is approved. Retest another pack in December.
+
 ## Mon 23 Nov 2026
 
 - Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Thursday. No store emails in Gmail, so no Gumroad yet. PLAN.md is still waiting, so CC2 to CC12 stay on hold.

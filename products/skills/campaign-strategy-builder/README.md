@@ -8,8 +8,8 @@ Board ready campaign strategy documents for any market: situation, audience, thr
 * `LICENSE.txt`: your licence
 
 ## Install (2 minutes)
-1. Open Claude and go to your Skills settings (skills work on every Claude plan, Free included, with code execution and file creation on; newer layouts call it Create and edit files).
-2. Upload `campaign-strategy-builder.zip`.
+1. In Claude, turn on code execution and file creation under Settings, then Capabilities (newer layouts call it Create and edit files). Skills work on every Claude plan, Free included.
+2. Go to Customize, then Skills. Tap +, choose Create skill, then Upload a skill, and pick `campaign-strategy-builder.zip`. Check its toggle is on.
 3. Start a new chat. The skill switches on by itself when your request matches.
 
 ## Try it with
@@ -19,7 +19,7 @@ Board ready campaign strategy documents for any market: situation, audience, thr
 * Turn this research deck into a creative brief
 
 ## Markets
-Name the market in your request and the skill builds everything local from it: casting, places, language, channels, prices and cultural dates. To make a market permanent, copy `references/markets/TEMPLATE.md` inside the skill, fill it in, and save it as `references/markets/<your-market>.md`. The East Africa module is included as a worked example.
+Name the market in your request and the skill builds everything local from it: casting, places, language, channels, prices and cultural dates. To make a market permanent, copy `references/markets/TEMPLATE.md` inside the skill, fill it in, and save it as `references/markets/<your-market>.md`. The East Africa module, with Kenya and Uganda in depth, is included as a worked example. A module is the starting layer: the skill still researches anything it leaves out for your country and city. After a market built from research, the skill offers to save it as a new module.
 
 ## Getting the best results
 * Attach whatever you have: brief, deck, logo, pack shots, reference images. The skill reads them.
