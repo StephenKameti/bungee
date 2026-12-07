@@ -52,7 +52,9 @@ Ramadan      A month of daytime fasting, about 11 days earlier each
              year, start and end set by moon sighting. Shapes the whole
              month where Muslims are many: post food near the evening
              meal and after it, shift posting times, keep content
-             welcoming to those not fasting
+             welcoming to those not fasting. Where Muslims are a
+             minority in the city, keep the month's rhythm and add
+             posts for the moment (SKILL.md Step 3)
 Eid al Fitr  The feast that ends Ramadan, one to three days, often a
              public holiday; date confirmed only the evening before
 Eid al Adha  About 70 days after Eid al Fitr; family, sharing, food
@@ -64,6 +66,9 @@ Holi         February or March; colour, play, spring
 Vesak        April to June; quiet and reflective in Buddhist markets
 Passover, Rosh Hashanah, Yom Kippur   Spring and early autumn; Yom
              Kippur is a fast, treat it as a quiet day
+Lent         Starts on Ash Wednesday, 46 days before Western Easter
+             (10 February in 2027); a calm, less indulgent tone in
+             Christian markets, never a sales hook
 Easter       Western and Orthodox dates differ most years; Good Friday
              is a quiet day in many Christian markets
 ```

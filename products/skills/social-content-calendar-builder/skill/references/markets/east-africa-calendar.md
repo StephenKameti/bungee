@@ -7,7 +7,7 @@ primary_reference: Kenya
 
 Companion file to `references/markets/east-africa.md`, which holds the fixed annual moments list, weekly and monthly rhythms, sporting anchors, hashtag sets and language rules. This file gives the fuller month-by-month content angles, arcs and avoid lists. Read the relevant month section before building any calendar for this market.
 
-The months below are written from Kenya and follow the solar calendar only. Ramadan and the two Eids move about 11 days earlier each year and can fall in any month: check the Islamic calendar section of `east-africa.md` first, and when Ramadan falls in the month, let it set the posting rhythm, above all on the coast and in Tanzania. For Tanzania, Uganda and Rwanda, take national dates from the fixed dates by country in `east-africa.md`, not from the Kenyan dates here.
+The months below are written from Kenya and follow the solar calendar only. Ramadan and the two Eids move about 11 days earlier each year and can fall in any month: check the Islamic calendar section of `east-africa.md` first, and when Ramadan falls in the month, let it set the posting rhythm, above all on the coast and in Tanzania. For Tanzania, Uganda and Rwanda, take national dates from the fixed dates by country in `east-africa.md`, not from the Kenyan dates here. Uganda has its own month guide at the end of this file. For any other country, research the month: this file is a starting layer, not the whole answer.
 
 ---
 
@@ -181,3 +181,24 @@ The months below are written from Kenya and follow the solar calendar only. Rama
 **Content angle:** December is the most emotional content month of the year. Nostalgia, gratitude, family, pride. The brands that earn this space have been consistent all year. December is not the time to introduce yourself, it's the time to celebrate what you've built.
 
 **Rural-home-area content:** Travelling to the rural home area for the holidays (locally, "going to shags") is a deeply Kenyan December ritual. Brands that acknowledge it, the matatu journey, the grandmother's cooking, the estate going quiet, earn massive organic engagement.
+
+---
+
+## UGANDA, MONTH BY MONTH
+
+Written from Kampala. Dates are the fixed public holidays and term starts; confirm each year, and research the month's own moments before writing. Swahili and Sheng lines above never apply here.
+
+- **January:** New Year's Day. Jan 26, Liberation Day: political, keep brands out. Back to routine and school fees ahead of the February term.
+- **February:** School Term I opens around early February (confirm). Feb 14, Valentine's Day, framed broadly. Feb 16, Archbishop Janani Luwum Day: quiet day, no product, no paid posts.
+- **March:** Mar 8, Women's Day, a public holiday: substantive content only. Easter often falls in March or April: Good Friday a quiet day, Easter Monday a public holiday.
+- **April:** Apr 13, the Kabaka's birthday, a Buganda moment in Kampala: mark it only with a native check of tone.
+- **May:** May 1, Labour Day. Term I ends and Term II opens around late May (confirm), with a fees squeeze.
+- **June:** Jun 3, Martyrs' Day: pilgrims gather at Namugongo in the days before; reverent, never promotional. Jun 9, Heroes' Day.
+- **July:** Jul 31, the Kabaka's coronation anniversary, a Buganda moment in Kampala.
+- **August:** Term II holidays; family and leisure content.
+- **September:** Term III opens around mid September (confirm).
+- **October:** Oct 9, Independence Day: national pride, never generic flag imagery.
+- **November:** Year end shopping event; value without inflated discounts.
+- **December:** Christmas and Boxing Day; travel to the home village is a strong December ritual. Research the local words for it from a native source rather than borrowing the Kenyan one.
+
+Eid al Fitr and Eid al Adha are public holidays and move about 11 days earlier each year; see the Islamic calendar section of `east-africa.md`.

@@ -1,11 +1,14 @@
 ---
 market: East Africa
-primary_reference: Kenya, with notes for Uganda, Tanzania and Rwanda where they diverge
+primary_reference: Kenya, with Uganda written in alongside it, and notes for Tanzania and Rwanda where they diverge
+countries: Kenya, Uganda, Tanzania, Rwanda, Zambia
 ---
 
 # Market Module: East Africa
 
-Load this when the brief states Kenya, or another East African market, as the market for the content calendar. Treat Kenya as the fullest reference inside the region; where another East African market diverges from it, that is noted inline. When the brief names a different market entirely, do not reuse this file, build or load the matching one instead.
+Load this when the brief states Kenya, or another East African market, as the market for the content calendar. Treat Kenya as the fullest reference inside the region. Uganda is written in alongside it under a "Uganda:" label; where Tanzania or Rwanda diverge, that is noted inline. Text with no country label is written from Kenya: check it before using it anywhere else. When the brief names a different market entirely, do not reuse this file, build or load the matching one instead.
+
+This module is a starting layer. Use what it says for the country it names, then research the rest for the brief's year: dates, places, pay rhythm, language lines and sensitive dates. Zambia is listed for lookup only, so research Zambia in full.
 
 For the month-by-month content angles, arcs and avoid lists, see `references/markets/east-africa-calendar.md`.
 
@@ -21,6 +24,8 @@ Primary local language in Kenya: Swahili, alongside English. Other countries dif
 - Local-language captions are cultural rewrites, not translations, the feeling must land, the words need not be literal
 - Common Swahili openers that work: "Saa hii...", "Ukweli ni...", "Mama anajua...", "Wakati wa..."
 - Never mix Swahili and English mid-sentence unless the brand is explicitly built on a Sheng or code-switch register
+
+Uganda: the local line for Kampala and the central region is Luganda, written as its own short sentence after an English line, never inside it. Words in everyday use that carry a caption: "Webale nnyo" (thank you very much), "Kale" (okay, fine), "jjajja" (grandparent), and "ssebo" and "nnyabo" (sir and madam, the respectful pair for a trade broadcast). Worked proverb: "Kamu, kamu, gwe muganda" (one twig and another make a bundle: small things add up). Kampala's urban youth register is Luyaaye, Luganda mixed with English, Swahili and street words; use it lightly, only for young urban audiences. Never fill a Ugandan line with Swahili openers or Sheng. Mark every Luganda line as draft until a native writer checks it, and list the check under Open items.
 
 ## Platforms that matter locally
 
@@ -55,7 +60,9 @@ SUNDAY:    Quiet, warm, family. Rest content. "Good Sunday" vibes.
 ```
 
 ### Optimal posting times
-6:00 AM (morning commute), 12:30 PM (lunch break), 5:30 PM (commute home / post-work scroll).
+6:00 AM (morning commute), 12:30 PM (lunch break), 5:30 PM (commute home / post work scroll). Kenya, Uganda and Tanzania share one time zone (East Africa Time, UTC plus 3), so the same windows work in Kampala and Dar es Salaam. Near the equator sunset moves little through the year, between about 6:30 and 7:15 PM; check the exact time for the city when a post is timed to sunset.
+
+Uganda: Kampala's rhythm follows the same salary effect at month end and month start, but research the year's pay pattern rather than assume Nairobi's. School fees fall due at each term start (around early February, late May and mid September; confirm the year's term dates), a squeeze worth acknowledging, never mocking.
 
 ## Fixed annual moments
 
@@ -84,6 +91,8 @@ Confirm current year dates for any moveable observance (Easter included) before 
 
 Eid al Fitr is a public holiday in Kenya, Tanzania, Uganda and Rwanda; Eid al Adha in Kenya, Tanzania and Uganda; Maulid in Tanzania. Ramadan moves about 11 days earlier each year and dates are set by moon sighting (2027: Ramadan from about 8 February, Eid al Fitr about 10 March; 2028: Ramadan from about 28 January, Eid al Fitr about 27 February; confirm each year). On the coast (Mombasa, Lamu, Dar es Salaam, Tanga, Zanzibar) and in many city neighbourhoods Ramadan shapes the whole month: futari (the evening meal) tables, daku (the pre dawn meal), posting around sunset and after it, no daytime eating content that mocks the fast, and Eid as the biggest family day of the year.
 
+Uganda: Muslims are a minority in Kampala, so Ramadan sets the tone of some posts rather than the rhythm of the month (SKILL.md Step 3). Kampala's best known Muslim neighbourhoods are Kibuli and Old Kampala, home of the national mosque. In Ugandan English the evening meal is usually called iftar; use the Swahili coastal words only if research shows the audience uses them. The Uganda Muslim Supreme Council announces the start of Ramadan and Eid; move any dated post once it does.
+
 ### Fixed dates by country (confirm the current gazette each year)
 
 ```
@@ -92,9 +101,15 @@ TANZANIA  JAN 12 Zanzibar Revolution Day · APR 7 Karume Day · APR 26
           · OCT 14 Nyerere Day, remembrance of the founding president,
           reflective, never promotional · DEC 9 Independence Day
 UGANDA    JAN 26 Liberation Day (political, keep brands out) · FEB 16
-          Janani Luwum Day · MAR 8 Women's Day, a public holiday · JUN 3
-          Martyrs' Day, the Namugongo pilgrimage, reverent · JUN 9
-          Heroes' Day · OCT 9 Independence Day
+          Archbishop Janani Luwum Day, remembrance of the archbishop
+          killed in 1977, reflective, never promotional: treat it as
+          a quiet day (2027 is the 50th anniversary) · MAR 8 Women's
+          Day, a public holiday · JUN 3 Martyrs' Day, the Namugongo
+          pilgrimage, reverent · JUN 9 Heroes' Day · OCT 9
+          Independence Day · Buganda kingdom, in Kampala: APR 13 the
+          Kabaka's birthday, JUL 31 his coronation anniversary.
+          Moveable: Good Friday, Easter Monday and both Eids. Confirm
+          whether a holiday on a weekend moves
 RWANDA    FEB 1 Heroes' Day · APR 7 Kwibuka, the start of the national
           week of mourning (7 to 13 April) and a 100 day remembrance
           period: no promotional, celebratory or entertainment content
@@ -104,6 +119,10 @@ RWANDA    FEB 1 Heroes' Day · APR 7 Kwibuka, the start of the national
           Umuganda community work morning: most activity stops until
           about midday, so post after it
 ```
+
+## Places
+
+Uganda: in Kampala, Kololo, Ntinda and Muyenga read salaried and comfortable; Bwaise and Mpererwe in Kawempe, and Namasuba on the Wakiso edge, read working and lower middle class, with many tenement rentals (mizigo). Wakiso's municipalities, Nansana, Kira, Makindye Ssabagabo and Entebbe, work as Kampala's dormitory. The arterial roads (Jinja Road, Entebbe Road, Gayaza Road, the Northern Bypass), the taxi parks and the boda boda are the daily commute. Open air markets, roadside stalls and small neighbourhood shops carry daily small amount buying. Use local retail words only from a native source; never carry the Kenyan ones across.
 
 ## Sporting calendar anchors
 
@@ -152,7 +171,7 @@ Sports
 Tanzania (never Kenyan tags)
 #DarEsSalaam #DarEats #Bongo #Tanzania #MadeInTanzania #MapishiYaKitanzania
 
-Uganda
+Uganda (never Kenyan or Tanzanian tags)
 #Kampala #KampalaEats #Uganda #MadeInUganda
 
 Rwanda
@@ -163,7 +182,7 @@ These are starting points. Check that a tag is live and used in the way you inte
 
 ## Wider East Africa notes
 
-Uganda (Kampala), Tanzania (Dar es Salaam) and Rwanda (Kigali) share some rhythms with Kenya, salary-date effects, faith calendar, regional sport, but have their own independence and national days, their own language mixes (Luganda and English code switching in Uganda; Swahili as the first language of business and media in Tanzania; Kinyarwanda alongside French and English in Rwanda), and their own hashtag conventions. Do not apply Kenyan hashtags or Sheng to these markets. Regional food and hospitality hashtags worth using where the brief covers that market specifically: #KampalaEats (Uganda), #DarEats (Tanzania). Treat each of these as its own module when the work is specific to it, rather than folding it silently into the Kenya reference.
+Uganda (Kampala), Tanzania (Dar es Salaam) and Rwanda (Kigali) share some rhythms with Kenya, salary date effects, faith calendar, regional sport, but have their own independence and national days, their own language mixes (Luganda and English code switching in Uganda; Swahili as the first language of business and media in Tanzania; Kinyarwanda alongside French and English in Rwanda), and their own hashtag conventions. Do not apply Kenyan hashtags or Sheng to these markets. Regional food and hospitality hashtags worth using where the brief covers that market specifically: #KampalaEats (Uganda), #DarEats (Tanzania). Uganda has its own labelled lines in each section; for Tanzania and Rwanda use the notes here and research the rest, rather than folding them silently into the Kenya reference.
 
 ## Languages by country
 
