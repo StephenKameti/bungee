@@ -40,7 +40,7 @@ Read the brief or conversation before asking. Extract what you can, then request
 5. **Campaign or content theme**, any active campaign the calendar should serve
 6. **Posting frequency**, how many posts per week (default: 3 per week on anchor days). A post is one idea on one date. It may run on several platforms, each with its own caption, and still counts once. A story or a messaging broadcast attached to a post does not count as another post. A week joined to a part week (Step 2) adds a post for each extra anchor day it holds.
 7. **Mandatories**, any legal, brand, or product claims restrictions
-8. **Prices, offers and brand facts**, prices in local currency, offer dates, stock, history, prizes and service promises. Use only what the brief gives. Where a post needs one that is missing, write a marked placeholder such as TSh [price, to confirm] and list it under Open items. Never invent a sell out, an anniversary, a delivery time or a prize.
+8. **Prices, offers and brand facts**, prices in local currency, offer dates, stock, history, prizes and service promises. Use only what the brief gives. Where a post needs one that is missing, write a marked placeholder such as TSh [price, to confirm] and list it under Open items. Placeholders are for prices, dates and names the post cannot run without. For anything else, such as a cooking time or a dose, write the caption so it is true without the fact, and list the fact under Open items. Never invent a sell out, an anniversary, a delivery time or a prize.
 
 ### Inferred Defaults (apply unless overridden)
 - **Anchor posting days**: Monday, Wednesday, Friday
@@ -48,7 +48,7 @@ Read the brief or conversation before asking. Extract what you can, then request
 - **Language**: the market's primary language, plus any code-switch or slang register the market module or brief calls for
 - **Cultural context**: this market's public holidays, sporting events, and neighbourhood-level or community-level social rhythms, baked in
 - **Image generation approach**: use an image model suited to photorealistic people and lifestyle scenes, a separate one suited to product and flat lay work, and a separate one suited to cinematic or editorial imagery, matched to what the user's own stack supports. When the stack is unknown, name the tool by type in every prompt and list the stack under Open items
-- **Deliverable language**: captions, story text, text on screen and broadcasts are in the market's language and register. Every other field (theme, visual direction, motion beats, notes, open items) is in the client's working language, the language the brief is written in. Where the two differ, put a one line gloss under each caption, story and broadcast, marked not for posting
+- **Deliverable language**: captions, story text, text on screen and broadcasts are in the market's language and register. Every other field (theme, visual direction, motion beats, notes, open items) is in the client's working language, the language the brief is written in. Where the two differ, put a one line gloss under each caption, story, broadcast and headline or text on screen, marked not for posting
 - **Hashtag strategy**: the count set per platform in Step 5, a mix of brand hashtag, category hashtag, and this market's own cultural hashtags
 
 ---
@@ -57,7 +57,7 @@ Read the brief or conversation before asking. Extract what you can, then request
 
 Every calendar is built on the 4-Pillar model. Assign each post a pillar before writing.
 
-Three hard rules: Pillar 1 at most 30% of posts, no pillar above 40%, and at least 1 community post a week. The brand type table below is a target to get close to, not a rule. When they clash, the hard rules win: round Pillar 1 down, and take the spare slots from the pillar furthest over its target. At 3 posts a week the weekly community post alone puts Community near 33%, which is correct.
+Three hard rules: Pillar 1 at most 30% of posts, no pillar above 40%, and at least 1 community post a week. The brand type table below is a target to get close to, not a rule. When they clash, the hard rules win: round Pillar 1 down, and give each spare slot to the pillar furthest under its target. The weekly community posts are never moved. At 3 posts a week the weekly community post alone puts Community near 33%, which is correct.
 
 Weeks run Monday to Sunday. A part week of three days or fewer at either end of the month joins the week next to it.
 
@@ -93,6 +93,8 @@ Apply this every month before writing any posts. Cultural moments are mandatory 
 Load the moments file for the markets in the brief: global moments plus the market's own moments. Start from `references/global-cultural-moments.md` for the moments that recur across many markets in some form (new year, a romantic or gifting occasion, international women's day, a major spring holiday period, a labour or workers day, a mother's or father's day equivalent, a major national day, a major faith or harvest calendar date, a year-end shopping event, the year-end holiday season). Then layer in `references/markets/<market>.md` for that market's own fixed dates, sporting anchors, monthly rhythms and weekly moments. Where a market module exists, its dates and framing take precedence over the generic dataset, since exact dates, moveable dates, and local weight all vary by market. A module never lists every date: always check the target month for the moveable faith and lunar dates in the global file, and for the country's own dates when the module covers it only in outline.
 
 Sensitive moments, remembrance days, disaster anniversaries, election dates, protest anniversaries, are always a rule, not a suggestion: no promotional content on those dates in that market. A national date applies across the market. A regional date applies when the calendar's cities sit in that region; elsewhere note it in the overview, keep that day's post free of price pushes and jokes about the event, and do not make it a quiet day. Check the market module and the brief for these dates before scheduling, and when in doubt, ask or research rather than guess.
+
+**Sensitive subjects.** Check each city in the brief for a live problem that touches how the product is bought, used or pictured: water, power, fuel, floods, prices, safety. Open and read at least two reports from the last 60 days; a headline is not a source. Put the facts and their date in the overview, set the affected scenes elsewhere, never joke about it, and write one holding reply. If a source will not open, list the point under Open items and do not state it as fact.
 
 **Quiet days.** On a sensitive date, or a day of worship the market keeps solemn (Good Friday, a remembrance day, a national day of mourning), post nothing promotional and pause paid posts. Either leave the day silent or post one plain line with no product, no CTA and no hashtags, and move the anchor slot to the nearest suitable day. The anchor day and CTA rules do not apply to a quiet day. When the quiet day is not an anchor day, no slot moves; still pause paid posts and broadcasts that day. Show it in the calendar as a quiet day, so nobody fills the gap.
 
@@ -137,6 +139,9 @@ its own full prompt.]
 [The real pack and logo are placed in design. In the prompt a pack is
 a plain shape in the brand colours with a smooth blank label panel
 and no lettering.]
+[Cleaners, medicines, alcohol and anything unsafe to swallow never
+share a frame with food, drink or a child, unless the brief asks for
+it. This holds for stills and film alike.]
 
 POSTING TIME: [Specific, e.g. "Friday 5:30 PM"]
 FORMAT: [Feed post / Short video / Story / Carousel, with specs if short video/Carousel]
@@ -176,7 +181,7 @@ Length: 40 to 120 words for feed posts. One storytelling post a
 Opener: First line must be a scroll-stopper, no "We are excited to..."
 Structure: Hook → Story or context → CTA → Hashtags (last line)
 Hashtag count: 8 to 12, also for a short video posted here. Mix: brand (1),
-               campaign (1 to 2), category (2 to 3), market cultural (2 to 4).
+               campaign (1 to 2), category (3 to 4), market cultural (3 to 5).
                None on stories.
 Language: Match brand register, formal for upper income tiers,
           the market's mass-market inflected language for broad reach,
@@ -276,7 +281,7 @@ These rules apply across all platforms and all brands:
 
 Structure:
 1. **Calendar overview**, brand, month, platform(s), total post count, pillar split, key cultural moments flagged, quiet days, dates still to confirm, and the feed look: four or five hex colours (from the brand, or proposed and marked proposed), one grade (colour, contrast, grain and skin tone, with no light source and no time of day in it), one type zone rule. Every visual prompt writes the feed look out in full, so the month hangs together as one grid, and states its own scene light, so a dusk, lamp lit or midday scene never contradicts the grade
-2. **Week-by-week breakdown**, each week as a section with its cultural context note
+2. **Week by week breakdown**, each week as a section with its cultural context note; posts, broadcasts and quiet days in strict date order
 3. **Per-post entries**, all six components, every post
 4. **Hashtag master list**, brand hashtags + category hashtags + this market's own cultural hashtags to rotate
 5. **Image production priority**, which 5 posts to brief to the designer first (usually the highest-reach moments: end-of-week posts, cultural moment posts, campaign hero posts)
