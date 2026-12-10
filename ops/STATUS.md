@@ -2,6 +2,27 @@
 
 Newest first. One entry per check in.
 
+## Thu 10 Dec 2026
+
+* Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Monday. No store emails in Gmail. Week 9 stays In progress in the roadmap. My Studio actions (CC11, CC13, CC14) still wait on PLAN.md.
+* Tomorrow, Fri 11 Dec, is the last day to approve PLAN.md for a Tue 9 Mar Studio launch. After that it is Tue 30 Mar, if approved by Fri 15 Jan.
+* Social Content Calendar Builder, proof run by fresh runners on the Cántaro (Mexico) and Jjuuni (Kampala) briefs, scored by a separate reviewer. All 14 fixes from Monday held. Jjuuni: Yes, a creative director would send it unchanged. Cántaro: No, by two small edits (a stale note on a live water crisis, a cleaner pictured beside food). Eight fixes applied so the skill now catches both, plus the hashtag mix that could not reach its own count. Not yet rerun. Monday's briefs had not been saved word for word, so these were rebuilt from its outputs and are now saved. The HTML version was not retested. Results in `ops/tests/social-content-calendar-builder/2026-12-10/`. Zips rebuilt. Merged to main.
+* `launch/jan-12` refreshed with today's main. Not merged: it needs your yes to Moments at USD 29 for launch week.
+* Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+* Next: Monday, a third Cántaro run to prove the eight fixes. Merge `launch/jan-12` the moment you say yes. CC2 the day PLAN.md is approved. Monday's post (`ops/launch/monday-posts/2026-12-14.md`) also ends in a missing store link, so hold it.
+
+## Mon 7 Dec 2026
+
+- Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Thursday. No store emails in Gmail. No word by Sat 5 Dec, 18:00, so option A (Tue 8 Dec) is off and `launch/dec-8` is retired. B is the plan: launch Tue 12 Jan on Gumroad, store set up by Fri 8 Jan, go or no go Sat 9 Jan, 18:00.
+- `launch/jan-12` refreshed with today's main and pushed. Site and posts checks pass on it. Not merged: it still needs your yes to Moments at USD 29 for launch week.
+- This is week 9 (7 to 13 Dec). Week 8 set to Slipped in the roadmap, week 9 to In progress. My Studio actions (CC11, CC13, CC14) still wait on PLAN.md.
+- Studio cannot launch Tue 19 Jan. Wrote `studio/REPLAN-DEC-2026.md`: approve PLAN.md by Fri 11 Dec and Studio launches Tue 9 Mar; by Fri 15 Jan and it launches Tue 30 Mar. Needs your pick.
+- Second December pack retest: Social Content Calendar Builder, run blind by fresh runners on two new invented briefs, Cántaro (refill cleaner, Mexico City and Guadalajara, January) and Jjuuni (porridge flour, Kampala, February), scored by a separate reviewer. Both No by a few edits: the shared colour line forced daylight into dusk and evening prompts, and some on screen lines were too short to read. Every 2027 date checked and right. 14 fixes in SKILL.md and its references: how posts count across platforms and broadcasts, which pillar rule wins, language of non caption fields, accents in hashtags, a stockist broadcast register, the full motion brief lines, and a Uganda layer in the East Africa module with the rule that a module is a starting layer. Results in `ops/tests/social-content-calendar-builder/2026-12-07/`. Zips rebuilt. Merged to main.
+- Monthly install check: Claude's help page now uploads skills from Customize, then Skills, then +, Create skill, Upload a skill. Store pages and site already said so; the six READMEs now match. Zips rebuilt. Merged to main.
+- Today's Monday post (`ops/launch/monday-posts/2026-12-07.md`) ends in a store link that does not exist. Hold it.
+- Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+- Next: Thursday, rerun the Social Content Calendar briefs to prove the fixes. Merge `launch/jan-12` the moment you say yes. CC2 the day PLAN.md is approved.
+
 ## Thu 3 Dec 2026
 
 - Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Monday. No store emails in Gmail, only a Gumroad promo. PLAN.md is still waiting, so CC2 to CC12 stay on hold, and so does this week's CC11. Week 8 stays In progress in the roadmap.
