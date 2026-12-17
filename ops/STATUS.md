@@ -2,6 +2,15 @@
 
 Newest first. One entry per check in.
 
+## Thu 17 Dec 2026
+
+* Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Monday. No store emails in Gmail. Week 10 stays In progress in the roadmap. My week 10 actions (CC15 billing, CC16 marketing site) still wait on PLAN.md.
+* Social Content Calendar Builder, fourth run by fresh runners on both saved briefs, scored by a separate reviewer. This time the runners also built the HTML file the pack promises, the first time since October: both render on phone and desktop, tabs and copy buttons work. Jjuuni (Kampala): Yes, a creative director would send it unchanged. Every 2027 Term One date is right and the first school morning leads the month. Cántaro (Mexico): No, by one edit. It says the Guadalajara water rotation runs to March, but on 14 Dec the state said it is being cut back until it ends. Third run in a row to miss the newest water news, so the end date search now runs last and reports the newest official statement, and the holding reply stays true either way. Nine fixes in all, plus one line keeping the skill's own file names out of the deliverable. Results in `ops/tests/social-content-calendar-builder/2026-12-17/`. Zips rebuilt. Merged to main.
+* `launch/jan-12` refreshed with today's main and pushed. Not merged: it needs your yes to Moments at USD 29 for launch week.
+* Monday's post (`ops/launch/monday-posts/2026-12-21.md`) also ends in a missing store link. Hold it. The holiday pause starts Monday: nothing ships, but check ins keep running so your answers get picked up.
+* Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+* Next: Monday, set week 10 in the roadmap and start the pause. A fifth Cántaro run to prove the water fix. Merge `launch/jan-12` the moment you say yes. CC2 the day PLAN.md is approved.
+
 ## Mon 14 Dec 2026
 
 * Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Thursday. No store emails in Gmail. PLAN.md was not approved by Fri 11 Dec, so a Tue 9 Mar Studio launch is off. Next window: approve by Fri 15 Jan and Studio launches Tue 30 Mar.
