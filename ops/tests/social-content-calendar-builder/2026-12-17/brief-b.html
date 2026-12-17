@@ -1,0 +1,658 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Jjuuni · February 2027 content calendar</title>
+<style>
+:root{--red:#8C2F1B;--gold:#D9A441;--cream:#F4EBDD;--ink:#2A1F1A;--leaf:#4F6B3A;
+--bg:#FBF6EE;--card:#FFFFFF;--tx:#2A1F1A;--mut:#6E6057;--line:#E7DCCB;--pre:#F6EFE3;--flag:#FFF1CF;--flagb:#D9A441;--quiet:#ECEAE6;
+--p1:#8C2F1B;--p2:#4F6B3A;--p3:#B97A12;--p4:#3A5A7A}
+@media (prefers-color-scheme:dark){:root{--bg:#17110E;--card:#221A16;--tx:#F4EBDD;--mut:#BBA996;--line:#3A2E27;--pre:#1B1411;--flag:#3A2C12;--flagb:#D9A441;--quiet:#2A2523;
+--p1:#E07A5F;--p2:#93B57A;--p3:#E5B451;--p4:#86AFD6}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);display:flex;gap:4px;overflow-x:auto;padding:8px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:0 0 auto;border:0;border-radius:999px;padding:8px 14px;background:transparent;color:var(--cream);font:600 14px system-ui;cursor:pointer}
+nav button[aria-selected=true]{background:var(--gold);color:var(--ink)}
+main{max-width:860px;margin:0 auto;padding:16px}
+.panel{display:none}.panel.on{display:block}
+.hero{background:var(--red);color:var(--cream);border-radius:20px;padding:28px 22px;margin-bottom:16px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-50px;bottom:-70px;width:170px;height:170px;border-radius:50%;background:var(--gold);opacity:.9}
+.hero h1{font:900 clamp(40px,11vw,76px)/.92 system-ui;letter-spacing:-.03em;margin:8px 0 12px;position:relative;z-index:1}
+.kick{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;margin:0;opacity:.85}
+.sub{margin:0;position:relative;z-index:1}
+.swatches{display:flex;gap:6px;margin-top:16px}.swatches span{width:28px;height:28px;border-radius:50%;border:2px solid var(--cream)}
+.wk h2{font:900 clamp(34px,9vw,56px)/1 system-ui;margin:6px 0 10px;letter-spacing:-.02em;color:var(--red)}
+@media (prefers-color-scheme:dark){.wk h2{color:var(--gold)}}
+.ctx{background:var(--card);border-left:6px solid var(--gold);padding:12px 14px;border-radius:10px;margin-bottom:16px}
+.ctx b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 16px;overflow-wrap:anywhere}
+.post{border-top:6px solid var(--pc)}.p1{--pc:var(--p1)}.p2{--pc:var(--p2)}.p3{--pc:var(--p3)}.p4{--pc:var(--p4)}
+.ph{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.num{font:900 40px/1 system-ui;color:var(--pc);min-width:52px}
+.bcn{color:var(--leaf)}.qn{color:var(--mut)}
+.date{font-weight:700}
+.badge{display:inline-block;font:700 12px system-ui;padding:3px 10px;border-radius:999px;background:var(--pc);color:#fff}
+@media (prefers-color-scheme:dark){.badge{color:#17110E}}
+.bcb{background:var(--leaf)}.qb{background:var(--mut)}
+.flag{background:var(--flag);border:2px solid var(--flagb);border-radius:10px;padding:6px 10px;font-weight:700;margin:6px 0}
+.flag:before{content:"★ ";color:var(--red)}
+.quiet{background:var(--quiet);border:2px dashed var(--mut)}
+dl.meta{display:grid;grid-template-columns:1fr;gap:2px 12px;margin:8px 0}
+dl.meta dt{font:700 11px system-ui;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin-top:6px}
+dl.meta dd{margin:0}
+@media (min-width:640px){dl.meta{grid-template-columns:130px 1fr}dl.meta dt{margin-top:2px}}
+h3{margin:0 0 8px}h4{margin:16px 0 6px;font-size:15px}
+.cnt{font-weight:400;color:var(--mut);font-size:12px}
+.cbox{position:relative}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--pre);border:1px solid var(--line);border-radius:10px;padding:12px;padding-top:34px;margin:0;font:14px/1.5 system-ui}
+pre.mono{font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace}
+pre.vp{font-size:13.5px}
+.copy{position:absolute;top:6px;right:6px;border:0;border-radius:8px;background:var(--ink);color:var(--cream);font:700 12px system-ui;padding:5px 10px;cursor:pointer}
+@media (prefers-color-scheme:dark){.copy{background:var(--gold);color:var(--ink)}}
+.copy.ok{background:var(--leaf);color:#fff}
+.gloss{font-style:italic;color:var(--mut);font-size:13px;margin:4px 0}
+.mix{font-size:12px;color:var(--mut);margin:2px 0}
+.vlab{font-weight:700;font-size:13px;margin:10px 0 4px}
+.stories{margin:4px 0;padding-left:18px}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media (min-width:640px){.pillars{grid-template-columns:repeat(4,1fr)}}
+.pil{border-radius:12px;padding:10px;background:var(--pre);border-top:5px solid var(--pc)}
+.pil b{font:900 34px/1 system-ui;color:var(--pc);display:block}.pil span{font-weight:700;display:block}.pil small{color:var(--mut)}
+.note{color:var(--mut);font-size:14px}
+.moments{list-style:none;padding:0;margin:0}.moments li{padding:8px 10px;border-radius:8px;margin:4px 0}
+.moments li.flag{font-weight:400;border-width:1px}.moments li.flag:before{content:"★ "}
+.moments li.quiet{background:var(--quiet);border:2px dashed var(--mut)}
+.moments li.note{background:var(--pre)}
+.rule{background:var(--pre);padding:8px 10px;border-radius:8px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.pal div{display:flex;flex-direction:column;gap:2px}.pal span{height:54px;border-radius:10px;border:1px solid var(--line)}
+.prio li,.open li{margin:8px 0}.prio a{color:var(--red);font-weight:700}
+@media (prefers-color-scheme:dark){.prio a{color:var(--gold)}}
+.prio span{color:var(--mut)}
+</style></head><body>
+<nav role="tablist"><button role="tab" data-p="overview" aria-selected="true">Overview</button><button role="tab" data-p="w1" aria-selected="false">Week 1</button><button role="tab" data-p="w2" aria-selected="false">Week 2</button><button role="tab" data-p="w3" aria-selected="false">Week 3</button><button role="tab" data-p="w4" aria-selected="false">Week 4</button><button role="tab" data-p="tags" aria-selected="false">Hashtags</button><button role="tab" data-p="prio" aria-selected="false">Image priority</button><button role="tab" data-p="open" aria-selected="false">Open items</button></nav><main>
+<section class="panel on" id="overview"><section class="hero"><p class="kick">February 2027 · Kampala + Wakiso</p><h1>Morning made<br>at home.</h1><p class="sub">Jjuuni social content calendar · 12 posts · 4 stockist broadcasts · 1 quiet day</p><div class="swatches"><span style="background:#8C2F1B" title="Sorghum Red #8C2F1B"></span><span style="background:#D9A441" title="Millet Gold #D9A441"></span><span style="background:#F4EBDD" title="Morning Cream #F4EBDD"></span><span style="background:#2A1F1A" title="Clay Ink #2A1F1A"></span><span style="background:#4F6B3A" title="Leaf Green #4F6B3A"></span></div></section>
+<div class="card"><dl class="meta">
+<dt>Brand</dt><dd>Jjuuni, millet and sorghum porridge flour made in Uganda. 500 g at UGX 3,500, 1 kg at UGX 6,500. Sold in small shops, supermarkets and the Nakasero, Owino and Kalerwe markets.</dd>
+<dt>Month</dt><dd>February 2027: Monday 1 to Sunday 28, four full Monday to Sunday weeks, no part weeks.</dd>
+<dt>Market</dt><dd>Kampala and Wakiso, Uganda. English leads; the local line is Luganda, written as its own sentence, marked draft until a native writer checks it.</dd>
+<dt>Theme and tone</dt><dd>Morning made at home. Tone: Kampala street smart.</dd>
+<dt>Platforms</dt><dd>Short video platform; photo and stories feed platform (feed, short video and stories); one messaging broadcast a week to stockists.</dd>
+<dt>Total</dt><dd>12 posts (3 a week on Monday, Wednesday, Friday). 4 stockist broadcasts, counted apart. 1 quiet day.</dd>
+</dl></div>
+<div class="card"><h3>Pillar split</h3><div class="pillars">
+<div class="pil p1"><b>3</b><span>P1 Brand / Product</span><small>25% · target 30%<br>Posts 1, 8, 12</small></div>
+<div class="pil p2"><b>3</b><span>P2 Lifestyle</span><small>25% · target 35%<br>Posts 4, 7, 10</small></div>
+<div class="pil p3"><b>4</b><span>P3 Community</span><small>33% · target 20%<br>Posts 3, 6, 9, 11</small></div>
+<div class="pil p4"><b>2</b><span>P4 Education</span><small>17% · target 15%<br>Posts 2, 5</small></div>
+</div><p class="note">FMCG mass market target row 30/35/20/15. P1 rounded down from 3.6 to 3. One community post a week takes Community to 4; the extra came out of Lifestyle first. Education kept at 2 (month of 12). No pillar above 40%.</p></div>
+<div class="card"><h3>Key moments</h3><ul class="moments">
+<li class="flag"><b>Mon 1 Feb</b> Term I opens (runs to Fri 30 Apr). School fees fall due: acknowledge the squeeze, never mock it.</li>
+<li class="flag"><b>Mon 8 Feb</b> Ramadan expected to begin, subject to moon sighting; the Uganda Muslim Supreme Council announces. Kampala iftar about 7:07 PM, suhoor ends about 5:50 AM. Muslims are a minority in Kampala: the month keeps its rhythm, with one post for the moment.</li>
+<li class="flag"><b>Wed 10 Feb</b> Ash Wednesday, Lent begins. Calm tone, nothing indulgent, never a sales hook.</li>
+<li class="note"><b>Thu 11 to Fri 12 Feb</b> Senior Five placement.</li>
+<li class="flag"><b>Sun 14 Feb</b> Valentine&#x27;s Day. Not an anchor day: Friday 12 carries it, love framed broadly so nobody is left out.</li>
+<li class="flag"><b>Mon 15 Feb</b> Senior One reports to secondary school.</li>
+<li class="quiet"><b>Tue 16 Feb</b> Archbishop Janani Luwum Day, a public holiday and the 50th anniversary of his killing in 1977. QUIET DAY.</li>
+<li class="flag"><b>Mon 22 Feb</b> Senior Five reports.</li>
+<li class="flag"><b>Fri 26 Feb</b> Month end. Public service salaries are due by the 28th, which is Sunday 28.</li>
+<li class="note"><b>Not this month</b> Eid al Fitr expected Tue 9 Mar; Women&#x27;s Day Mon 8 Mar; Good Friday Fri 26 Mar; AFCON in East Africa 19 Jun to 18 Jul 2027.</li>
+</ul></div>
+<article class="card quiet"><h3>Quiet day</h3><p>Tuesday 16 February, Archbishop Janani Luwum Day (50th anniversary). Not an anchor day, so no slot moves. Every channel stays silent: no organic post, paid posts paused all day, no stockist broadcast (moved to Wednesday 17), community replies only for customer service, plain and with no product push.</p></article>
+<div class="card"><h3>Dates still to confirm</h3><ul><li>Ramadan start (provisional Mon 8 Feb): Post 4 moves if the announcement differs.</li><li>2026 UCE results release: not announced. Last year&#x27;s came out Fri 13 Feb 2026, so it may land this month.</li><li>Term dates are from the national press (1 Dec 2026); the ministry circular itself could not be opened.</li></ul></div>
+<div class="card"><h3>Sensitive subjects</h3><p class="note">Researched 17 Dec 2026.</p>
+<h4>Water</h4><p>NWSC says Greater Kampala has enough water but the network cannot deliver it: dry taps and rationing in many areas. Nile Post (6 Nov 2026) names Rubaga, Lungujja, Makindye, Nateete, Busega, Bulenga, Kakiri and Nansana among homes getting water under 12 hours a day; The Observer (11 Nov 2026) puts it at over five million customers across Greater Kampala; UBC (7 Dec 2026) lists supply cuts in Bukoto, Kisaasi, Kyanja, Kiwatule, Najjera, Naalya, Kireka, Bweyogerere, Kamwokya, Kyebando and parts of Matugga during Katosi interconnection works; Nile Post via AllAfrica (9 Dec 2026) adds Mutungo, Luzira, Butabika and Kirombe. Relief: the K-FLOWS programme runs November 2026 to April 2027; Package 2B is due around August 2027; no end date for the Katosi works.</p><p class="rule"><b>What we do:</b> Porridge needs water, so every kitchen scene is set outside the named areas (Ntinda, Kibuli, Muyenga, Mpererwe, Namasuba, Bwaise), no tap runs on screen, no water is wasted, and no copy jokes about water.</p>
+<h4>Food prices and household costs</h4><p>UBOS: headline inflation rose to 7.2% in November 2026 from 5.8% in October; food crops up 17.5%, maize flour up 12.5% to an average Shs3,112 a kilo, diesel up 54.1% on the year (SoftPower News, 30 Nov 2026). EPRC (16 Dec 2026): inflation for low income Kampala households was 8.8% in November, and January fees and rent will strain households that spent in December. Bank of Uganda projects headline inflation of 7.5 to 8% over the next 12 months (AllAfrica, 9 Nov 2026); no easing date has been announced.</p><p class="rule"><b>What we do:</b> Prices are stated plainly, value is shown with the brief&#x27;s own numbers, the word cheap is never used, and fees and month end are acknowledged, never joked about.</p>
+<h4>Power</h4><p>UEDCL warned of up to 10 hours of intermittent supply on 24 Nov 2026 for Kololo, Naguru, Bukoto, Lugogo, Namuwongo and nearby areas (Pulse Uganda, 23 Nov 2026). Government told Parliament vandalism linked outages in Kampala would end by the end of November 2026 (Radio Sapientia, 11 Nov 2026). No report from the last 14 days was found, so this is not stated as current fact.</p><p class="rule"><b>What we do:</b> No scene relies on an electric cooker or kettle; no blackout jokes. Listed under Open items.</p>
+<h4>Holding reply</h4><div class="cbox"><button class="copy" data-t="c1" aria-label="Copy">Copy</button><pre id="c1" class="cap">Thank you for telling us. A lot of homes in Kampala and Wakiso are stretching every shilling right now, and some are waiting on the taps too. We won&#x27;t make light of that. If there&#x27;s anything we can help with, send us a message and a real person will answer.</pre></div></div>
+<div class="card"><h3>Feed look</h3><div class="pal">
+<div><span style="background:#8C2F1B"></span><b>Sorghum Red</b><code>#8C2F1B</code></div>
+<div><span style="background:#D9A441"></span><b>Millet Gold</b><code>#D9A441</code></div>
+<div><span style="background:#F4EBDD"></span><b>Morning Cream</b><code>#F4EBDD</code></div>
+<div><span style="background:#2A1F1A"></span><b>Clay Ink</b><code>#2A1F1A</code></div>
+<div><span style="background:#4F6B3A"></span><b>Leaf Green</b><code>#4F6B3A</code></div>
+</div><p class="note">Proposed, to confirm.</p><p><b>Grade:</b> warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold.</p><p><b>Type zone:</b> All type sits in the top 22% band or the bottom 20% band of the frame, in Clay Ink #2A1F1A on light areas or Morning Cream #F4EBDD on dark areas, never over a face, a hand or the cup.</p></div></section>
+<section class="panel" id="w1"><section class="wk"><p class="kick">Mon 1 to Sun 7 Feb</p><h2>Week 1</h2><div class="ctx"><b>Cultural context</b> Term I opens Monday 1 (runs to 30 April). Public service pay is due by the 28th each month, so January pay should be in, but school fees fall due now and November inflation hit low income Kampala households hardest (8.8%, EPRC). Acknowledge the squeeze, never mock it. Local reference this week: chapati, mandazi and the roadside rolex (Post 3).</div></section>
+<article class="card post p1" id="post1">
+<header class="ph"><div class="num">01</div><div><div class="date">Mon 1 Feb · 6:00 AM</div><span class="badge p1">P1 Brand / Product</span></div></header>
+<div class="flag">Term I opens today</div>
+<dl class="meta">
+<dt>Theme</dt><dd>Term I opens today, so the month&#x27;s line, Morning made at home, launches on the first school morning of the year, with both pack sizes and prices.</dd>
+<dt>Platform</dt><dd>Short video platform (15 s video); photo and stories feed (same video as a feed short video, plus 3 story frames).</dd>
+<dt>Format</dt><dd>Short video, 15 s, 9:16 master at 1080 x 1920, 30 fps; 4:5 and 1:1 cut from the same timeline for the feed grid. Stories: 3 static frames.</dd>
+<dt>Posting time</dt><dd>Monday 1 Feb, 6:00 AM</dd>
+<dt>CTA</dt><dd>Comment: what time your house woke up today.</dd>
+</dl>
+<h4>Caption · Short video platform <span class="cnt">52 words · 5 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c2" aria-label="Copy">Copy</button><pre id="c2" class="cap">Term One. Day one. Uniforms ironed, shoes found, taxi fare counted.
+
+Before anyone leaves the house, one pot does the rounds.
+
+Jjuuni millet and sorghum porridge flour, made in Uganda. 500 g for UGX 3,500. 1 kg for UGX 6,500.
+
+Kale, tugende.
+
+What time was your house up today? Tell us below.
+
+#Jjuuni #MorningMadeAtHome #Kampala #Uganda #TermOne</pre></div>
+<p class="gloss">Gloss, not for posting: Kale, tugende = Okay, let&#x27;s go.</p>
+<h4>Caption · Photo feed (short video post) <span class="cnt">74 words · 10 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c3" aria-label="Copy">Copy</button><pre id="c3" class="cap">Day one of Term One, and the house is up before the sun.
+
+Shoes by the door. Fees envelope on the table. One pot of porridge on the stove for everybody. That&#x27;s how a Kampala morning gets made at home.
+
+Jjuuni millet and sorghum porridge flour: 500 g at UGX 3,500, 1 kg at UGX 6,500, in shops and supermarkets across Kampala and Wakiso.
+
+Kale, tugende.
+
+Drop the time your house woke up today.
+
+#Jjuuni #MorningMadeAtHome #Porridge #MilletPorridge #UgandanBreakfast #BreakfastAtHome #Kampala #Uganda #TermOne #MadeInUganda</pre></div>
+<p class="gloss">Gloss, not for posting: Kale, tugende = Okay, let&#x27;s go.</p>
+<p class="mix">brand 1 (#Jjuuni) · campaign 1 (#MorningMadeAtHome) · category 4 (#Porridge #MilletPorridge #UgandanBreakfast #BreakfastAtHome) · market cultural 4 (#Kampala #Uganda #TermOne #MadeInUganda)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Poster frame and master still (photographic)</p>
+<div class="cbox"><button class="copy" data-t="c4" aria-label="Copy">Copy</button><pre id="c4" class="vp">Vertical 9:16 photograph, medium wide shot at table height. A small, tidy kitchen and sitting room in a rented two room house in Ntinda, Kampala, on a weekday in early February, the dry season, at 6:10 in the morning just before sunrise. A mother in her early thirties in a navy work dress and a cream cotton head wrap pours porridge from a dented aluminium saucepan into three white enamel mugs on a wooden table. Her son, about nine, in a pressed light blue school shirt with no crest and grey shorts, buttons his collar beside her; a school bag waits by the door and black shoes sit polished on a sheet of newspaper. On the table stands a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it. A small gas ring on a low counter, no tap in frame. Scene light: one warm tungsten bulb overhead plus cool blue pre dawn light through a small window with burglar bars; steam from the mugs catches the bulb. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% of the frame as plain painted wall for the headline. No text overlay in the generated image; type is added in design. Tool: a photoreal people and lifestyle image model.</pre></div>
+<h4>Motion brief</h4>
+<div class="cbox"><button class="copy" data-t="c5" aria-label="Copy">Copy</button><pre id="c5" class="mono">MOTION: 15 s · 9:16 master, 4:5 and 1:1 from the same timeline · 120 BPM, original track · route live action, type and price cards code drawn on top
+HOOK ON SCREEN (0 to 2 s): A phone alarm reading 5:30 is silenced by a thumb; big type: &quot;Term One. Day one.&quot;
+BEATS:
+  1.1 | Alarm silenced, cut to the dark kitchen as the bulb clicks on | &quot;Term One. Day one.&quot; 0.3 to 2.0 s
+  2.1 | Flour paste stirred into the saucepan, steam rises | &quot;Everyone out by seven.&quot; 2.3 to 4.0 s
+  3.1 | Three cuts on the beat: shoes polished, collar buttoned, fees envelope into a bag | no text
+  4.1 | Porridge poured into three mugs on the downbeat | &quot;One pot. Whole house.&quot; 6.2 to 8.0 s
+  5.1 | Mother and son drink standing; he laughs, she checks the clock | &quot;Morning made at home.&quot; 8.2 to 10.0 s
+  6.1 | The real pack slides in beside the pot | stacked: &quot;500 g · UGX 3,500&quot; over &quot;1 kg · UGX 6,500&quot; 10.2 to 12.8 s
+  7.3 | Door opens to blue morning light; logo lands on the beat | &quot;Kale, tugende.&quot; (gloss in brief: Okay, let&#x27;s go) 13.0 to 15.0 s
+SOUND: Original warm acoustic guitar and shaker loop at 120 BPM; key effect: a spoon tapping an enamel mug at 6.0 s.
+SOUND OFF TEST: A school morning, one pot feeding the house, both pack sizes with prices, the brand.
+POSTER FRAME: 6.5 s (the pour)
+BUILD FIRST: The 9:16 live action cut, because the feed versions and the poster still all come from it.
+CHECK BEFORE FINAL: The stacked price card holds its full 2.6 s; the pack is the real pack, never redrawn; the school shirt carries no real school&#x27;s crest.</pre></div>
+<h4>Story frames <span class=cnt>static · no hashtags</span></h4><ul class=stories>
+<li>Frame 1 · &quot;Term One. Day one.&quot; · poll sticker &quot;Up before 6?&quot; Yes / No · 6 s</li>
+<li>Frame 2 · &quot;One pot. Whole house.&quot; · no sticker · 5 s</li>
+<li>Frame 3 · &quot;500 g · UGX 3,500&quot; · no sticker · 5 s</li>
+</ul>
+</article>
+<article class="card bc"><header class="ph"><div class="num bcn">B</div><div><div class="date">Tue 2 Feb</div><span class="badge bcb">Stockist broadcast · not a post</span></div></header><h4>Stockist broadcast 1: term start <span class="cnt">55 words</span></h4><dl class="meta"><dt>Send</dt><dd>Tuesday 2 Feb, 8:00 AM</dd><dt>Image</dt><dd>1:1 crop of Post 1&#x27;s poster frame (the pour), no text.</dd></dl><div class="cbox"><button class="copy" data-t="c6" aria-label="Copy">Copy</button><pre id="c6" class="cap">Gyebale ko, [shop owner&#x27;s name].
+Schools opened yesterday and mornings at home are busy again. Please check your shelf has both Jjuuni sizes this week: 500 g at UGX 3,500 and 1 kg at UGX 6,500.
+Short on either? Reply with how many you need and I&#x27;ll arrange your order.
+Mwebale nnyo,
+[Rep name], Jjuuni</pre></div><p class="gloss">Gloss, not for posting: Gyebale ko = Well done for the work, a greeting to someone at work. Mwebale nnyo = Thank you very much (respectful).</p></article>
+<article class="card post p4" id="post2">
+<header class="ph"><div class="num">02</div><div><div class="date">Wed 3 Feb · 5:30 PM</div><span class="badge p4">P4 Education</span></div></header>
+<dl class="meta">
+<dt>Theme</dt><dd>First week of term, rushed mornings: the one move that keeps porridge smooth, a cold water paste before the flour meets the pot.</dd>
+<dt>Platform</dt><dd>Short video platform (15 s how to); photo feed carousel (4 frames).</dd>
+<dt>Format</dt><dd>Short video, 15 s, 9:16 at 1080 x 1920, 30 fps. Carousel: 4 frames at 4:5, 1080 x 1350.</dd>
+<dt>Posting time</dt><dd>Wednesday 3 Feb, 5:30 PM (for tomorrow&#x27;s morning)</dd>
+<dt>CTA</dt><dd>Save it; comment sugar or no sugar.</dd>
+</dl>
+<h4>Caption · Short video platform <span class="cnt">51 words · 5 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c7" aria-label="Copy">Copy</button><pre id="c7" class="cap">Lumps? Not today.
+
+Flour into a cup, a little cold water, stir to a smooth paste. Get your water boiling. Pour the paste in slowly and keep stirring. Take it off when it&#x27;s as thick as your house likes it.
+
+Sugar or no sugar is your call. Save this for tomorrow.
+
+#Jjuuni #MorningMadeAtHome #PorridgeHack #Kampala #UgandanFood</pre></div>
+<h4>Caption · Photo feed (carousel) <span class="cnt">82 words · 10 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c8" aria-label="Copy">Copy</button><pre id="c8" class="cap">Lumps are optional. Here&#x27;s how to skip them.
+
+1. Put the flour in a cup and add a little cold water.
+
+2. Stir to a smooth paste with no dry spots.
+
+3. Bring your water to the boil.
+
+4. Pour the paste in slowly and keep stirring.
+
+5. Take it off when it&#x27;s as thick as your house likes it.
+
+Swipe for the steps, then save it for the morning rush.
+
+Mwebale nnyo.
+
+House rule: sugar or no sugar? Tell us below.
+
+#Jjuuni #MorningMadeAtHome #Porridge #MilletPorridge #HowToCook #BreakfastAtHome #Kampala #Uganda #MadeInUganda #Wakiso</pre></div>
+<p class="gloss">Gloss, not for posting: Mwebale nnyo = Thank you very much (to all of you).</p>
+<p class="mix">brand 1 · campaign 1 · category 4 (#Porridge #MilletPorridge #HowToCook #BreakfastAtHome) · market cultural 4 (#Kampala #Uganda #MadeInUganda #Wakiso)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Carousel frame 1 (type only, design spec)</p>
+<div class="cbox"><button class="copy" data-t="c9" aria-label="Copy">Copy</button><pre id="c9" class="vp">Portrait 4:5 design frame, no photograph. Background Morning Cream #F4EBDD. Headline &quot;Lumps are optional.&quot; in Clay Ink #2A1F1A, a heavy condensed sans at about 12% of frame height, set left in the top 22% band. A Millet Gold #D9A441 circle, 30% of frame width, sits lower right holding &quot;5 steps&quot; in Sorghum Red #8C2F1B. A thin Leaf Green #4F6B3A rule runs along the bottom 20% band above the logo, which is placed in design. Grade does not apply: flat colour only.</pre></div>
+<p class="vlab">Carousel frame 2 (photographic): the paste</p>
+<div class="cbox"><button class="copy" data-t="c10" aria-label="Copy">Copy</button><pre id="c10" class="vp">Portrait 4:5 photograph, tight overhead close up. Two hands, a woman&#x27;s, dark skinned with short unpainted nails, stir a smooth pale brown millet and sorghum paste in a white enamel cup with a dented steel spoon, on a worn wooden counter in a home kitchen in Mpererwe, Kampala, on an early February evening in the dry season. Beside the cup, a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it, standing open. A small steel jug of cold water rests at the edge of the frame. No tap in frame. Scene light: late afternoon window light from the left, soft and warm, with a gentle shadow to the right of the cup. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: leave the top 22% as clear counter for the step line &quot;1. Cold water paste&quot;. No text overlay in the generated image; type is added in design. Tool: a product and flat lay image model.</pre></div>
+<p class="vlab">Carousel frame 3 (photographic): the pour</p>
+<div class="cbox"><button class="copy" data-t="c11" aria-label="Copy">Copy</button><pre id="c11" class="vp">Portrait 4:5 photograph, close three quarter side angle at pot height. In the same Mpererwe home kitchen, an early February evening, a ribbon of smooth paste pours from the white enamel cup into a dented aluminium saucepan of water at a rolling boil on a single gas ring, while a wooden spoon stirs. Steam curls up past the rim. No tap, no other appliances in frame. Scene light: warm evening light from a small window on the left mixing with the blue flame of the gas ring below the pot. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the bottom 20% as dark stove surface for the step line &quot;3. Pour slow. Keep stirring.&quot; No text overlay in the generated image; type is added in design. Tool: a product and flat lay image model.</pre></div>
+<p class="vlab">Carousel frame 4 (photographic): the cup</p>
+<div class="cbox"><button class="copy" data-t="c12" aria-label="Copy">Copy</button><pre id="c12" class="vp">Portrait 4:5 photograph, tight still life at a low 30 degree angle. One white enamel mug of finished, smooth, glossy millet and sorghum porridge on a wooden table in a Mpererwe home, early February morning in the dry season, a small dish of sugar beside it with a teaspoon. a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it stands behind, softly out of focus. Scene light: low, warm morning sun through a window on the right, a long soft shadow falling left, steam backlit. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as soft wall for &quot;Save this for the morning.&quot; No text overlay in the generated image; type is added in design. Tool: a product and flat lay image model.</pre></div>
+<h4>Motion brief</h4>
+<div class="cbox"><button class="copy" data-t="c13" aria-label="Copy">Copy</button><pre id="c13" class="mono">MOTION: 15 s · 9:16 master, 1:1 from the same timeline · 120 BPM, original track · route live action macro, step cards code drawn on top
+HOOK ON SCREEN (0 to 2 s): Macro of dry flour meeting cold water in a cup; big type: &quot;Lumps? Not today.&quot;
+BEATS:
+  1.1 | Cold water hits dry flour in a cup, macro | &quot;Lumps? Not today.&quot; 0.2 to 1.8 s
+  2.1 | Spoon stirs it into a smooth paste, top shot | &quot;1. Cold water paste&quot; 2.2 to 4.0 s
+  3.1 | Saucepan at a rolling boil on a gas ring | &quot;2. Water on the boil&quot; 4.2 to 6.0 s
+  4.1 | Paste poured in a slow ribbon, spoon stirring | &quot;3. Pour slow. Keep stirring.&quot; 6.2 to 8.4 s
+  5.2 | Porridge thickens; the spoon lifts and it ribbons back | &quot;4. Stop when it&#x27;s yours.&quot; 8.8 to 10.8 s
+  6.3 | Poured into an enamel mug, top shot | no text
+  7.1 | Real pack beside the mug; logo lands on the downbeat | &quot;Save it for tomorrow.&quot; 12.2 to 15.0 s
+SOUND: Original light percussion and kalimba loop at 120 BPM; key effect: a wooden spoon tapping the pot rim at 6.0 s.
+SOUND OFF TEST: Four numbered steps on screen make the method clear without audio.
+POSTER FRAME: 7.0 s (the pour)
+BUILD FIRST: The macro paste shot, because the hook and the poster both depend on it reading as smooth, not lumpy.
+CHECK BEFORE FINAL: Step cards stay up their full hold; no tap or running water in any shot; the method matches the instructions on the real pack (see Open items).</pre></div>
+</article>
+<article class="card post p3" id="post3">
+<header class="ph"><div class="num">03</div><div><div class="date">Fri 5 Feb · 12:30 PM</div><span class="badge p3">P3 Community</span></div></header>
+<dl class="meta">
+<dt>Theme</dt><dd>Friday, the week&#x27;s highest reach: settle the breakfast debate, porridge with chapati, mandazi, a rolex, or on its own.</dd>
+<dt>Platform</dt><dd>Photo and stories feed: single image feed post plus 2 story frames.</dd>
+<dt>Format</dt><dd>Feed post, single image, 4:5 at 1080 x 1350. Stories: 2 static frames with a quiz sticker.</dd>
+<dt>Posting time</dt><dd>Friday 5 Feb, 12:30 PM</dd>
+<dt>CTA</dt><dd>Comment your letter and your area.</dd>
+</dl>
+<h4>Caption · Photo feed <span class="cnt">45 words · 10 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c14" aria-label="Copy">Copy</button><pre id="c14" class="cap">Settle this for Kampala. Porridge on its own, or porridge with a partner?
+
+A: chapati, torn and dipped
+
+B: mandazi, still warm
+
+C: a rolex from the roadside
+
+D: nothing, the cup is enough
+
+Drop your letter and your area below. We&#x27;re reading every one.
+
+#Jjuuni #MorningMadeAtHome #Porridge #UgandanBreakfast #UgandanFood #Chapati #Kampala #Uganda #KampalaLife #Wakiso</pre></div>
+<p class="mix">brand 1 · campaign 1 · category 4 (#Porridge #UgandanBreakfast #UgandanFood #Chapati) · market cultural 4 (#Kampala #Uganda #KampalaLife #Wakiso)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Feed image (photographic flat lay)</p>
+<div class="cbox"><button class="copy" data-t="c15" aria-label="Copy">Copy</button><pre id="c15" class="vp">Portrait 4:5 photograph, straight overhead flat lay. A worn wooden table in a family home in Bwaise, Kampala, on a February late morning in the dry season. Centre: one white enamel mug of smooth millet and sorghum porridge. Around it, four quadrants: top left a folded chapati on a tin plate; top right three mandazi on brown paper; bottom left a rolex wrapped in plain white paper, cut to show egg and cabbage; bottom right an empty, clean patch of table. At the top edge, a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it, lying on its side. Scene light: bright late morning sun through a doorway to the right, crisp short shadows to the left. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the bottom 20% as clear table for the four letters A to D, set in design one per quadrant. With text overlay: letters A, B, C, D in Millet Gold #D9A441 circles placed in design. Without: the same image clean. Tool: a product and flat lay image model.</pre></div>
+<h4>Story frames <span class=cnt>static · no hashtags</span></h4><ul class=stories>
+<li>Frame 1 · &quot;Porridge and what?&quot; · quiz sticker A chapati / B mandazi / C rolex / D just porridge · 7 s</li>
+<li>Frame 2 · &quot;Where are you drinking it?&quot; · question sticker · 6 s</li>
+</ul>
+</article></section>
+<section class="panel" id="w2"><section class="wk"><p class="kick">Mon 8 to Sun 14 Feb</p><h2>Week 2</h2><div class="ctx"><b>Cultural context</b> Ramadan expected from Monday 8 (provisional, UMSC to announce; iftar about 7:07 PM, suhoor ends about 5:50 AM). Muslims are a minority in Kampala: the month keeps its rhythm, Post 4 marks the moment after iftar, and no daytime eating content is aimed at those fasting. Ash Wednesday on Wednesday 10: calm tone. Senior Five placement 11 to 12. Valentine&#x27;s Day Sunday 14 is carried by Friday, framed broadly. Mid month lull: community and value content. Local reference: Kibuli (Post 4).</div></section>
+<article class="card post p2" id="post4">
+<header class="ph"><div class="num">04</div><div><div class="date">Mon 8 Feb · 7:20 PM</div><span class="badge p2">P2 Lifestyle</span></div></header>
+<div class="flag">Ramadan expected to begin (provisional)</div>
+<dl class="meta">
+<dt>Theme</dt><dd>Ramadan is expected to begin; a quiet, warm nod to the homes in Kibuli getting up for suhoor, the most literal morning made at home.</dd>
+<dt>Platform</dt><dd>Photo and stories feed: single image feed post plus 2 story frames.</dd>
+<dt>Format</dt><dd>Feed post, single image, 4:5 at 1080 x 1350. Stories: 2 static frames.</dd>
+<dt>Posting time</dt><dd>Monday 8 Feb, 7:20 PM (after iftar, about 7:07 PM in Kampala). If the start is announced for Wednesday 10, move to Tuesday 9 at 7:20 PM.</dd>
+<dt>CTA</dt><dd>Tag the person who wakes your house for suhoor.</dd>
+</dl>
+<h4>Caption · Photo feed <span class="cnt">64 words · 10 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c16" aria-label="Copy">Copy</button><pre id="c16" class="cap">Ramadan Kareem to every home in Kibuli and across Kampala.
+
+For the next month some of the city&#x27;s earliest mornings start in the dark, in a quiet kitchen, before the dawn prayer. Somebody gets up first and gets the pot going for everyone.
+
+To whoever that is in your house: we see you.
+
+Mwebale nnyo.
+
+Tag the person who wakes your house for suhoor.
+
+#Jjuuni #MorningMadeAtHome #Porridge #UgandanBreakfast #HomeCooking #RamadanKareem #Ramadan2027 #Kampala #Uganda #KampalaLife</pre></div>
+<p class="gloss">Gloss, not for posting: Mwebale nnyo = Thank you very much (said with respect).</p>
+<p class="mix">brand 1 · campaign 1 · category 3 (#Porridge #UgandanBreakfast #HomeCooking) · market cultural 5 (#RamadanKareem #Ramadan2027 #Kampala #Uganda #KampalaLife)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Feed image (photographic)</p>
+<div class="cbox"><button class="copy" data-t="c17" aria-label="Copy">Copy</button><pre id="c17" class="vp">Portrait 4:5 photograph, medium shot from a doorway, eye level. A small family kitchen in Kibuli, Kampala, at 4:50 in the morning in early February, the dry season, first days of Ramadan. A young man in his twenties in a white kanzu stirs a saucepan of porridge on a gas ring; his grandmother, in a soft printed headscarf, sits at a small table holding prayer beads, and his teenage sister sets out three enamel mugs. Through a small window, the dark outline of a hill with a distant minaret. a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it stands on a wooden shelf. No tap in frame. Scene light: one warm lamp on the shelf and the blue flame of the gas ring; deep night blue outside the window. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as dark wall and window for the line &quot;Ramadan Kareem&quot; if used. With text overlay: &quot;Ramadan Kareem&quot; in Morning Cream #F4EBDD in the top band. Without: clean. Tool: a cinematic editorial image model.</pre></div>
+<h4>Story frames <span class=cnt>static · no hashtags</span></h4><ul class=stories>
+<li>Frame 1 · &quot;Ramadan Kareem, Kampala.&quot; · no sticker · 5 s</li>
+<li>Frame 2 · &quot;Who wakes your house?&quot; · question sticker · 6 s</li>
+</ul>
+</article>
+<article class="card bc"><header class="ph"><div class="num bcn">B</div><div><div class="date">Tue 9 Feb</div><span class="badge bcb">Stockist broadcast · not a post</span></div></header><h4>Stockist broadcast 2: mid month <span class="cnt">59 words</span></h4><dl class="meta"><dt>Send</dt><dd>Tuesday 9 Feb, 8:00 AM</dd><dt>Image</dt><dd>1:1 crop of Post 2&#x27;s carousel frame 4 (the finished cup), no text.</dd></dl><div class="cbox"><button class="copy" data-t="c18" aria-label="Copy">Copy</button><pre id="c18" class="cap">Gyebale ko, [shop owner&#x27;s name].
+Mid month, money is tight for a lot of customers, so the 500 g pack at UGX 3,500 is the one they reach for. Please put it at the front of your flour shelf this week.
+Need more 500 g? Reply with the number and I&#x27;ll arrange your order.
+Mwebale nnyo,
+[Rep name], Jjuuni</pre></div><p class="gloss">Gloss, not for posting: Gyebale ko = Well done for the work. Mwebale nnyo = Thank you very much (respectful).</p></article>
+<article class="card post p4" id="post5">
+<header class="ph"><div class="num">05</div><div><div class="date">Wed 10 Feb · 12:30 PM</div><span class="badge p4">P4 Education</span></div></header>
+<div class="flag">Ash Wednesday: calm tone</div>
+<div class="flag">Mid month lull</div>
+<dl class="meta">
+<dt>Theme</dt><dd>Mid month, when the pack has to last: four habits that keep an opened pack of flour dry and easy to use. Ash Wednesday falls today, so the tone stays calm and plain.</dd>
+<dt>Platform</dt><dd>Photo feed carousel (3 frames).</dd>
+<dt>Format</dt><dd>Carousel, 3 frames at 4:5, 1080 x 1350.</dd>
+<dt>Posting time</dt><dd>Wednesday 10 Feb, 12:30 PM</dd>
+<dt>CTA</dt><dd>Share your storage trick in the comments.</dd>
+</dl>
+<h4>Caption · Photo feed (carousel) <span class="cnt">72 words · 10 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c19" aria-label="Copy">Copy</button><pre id="c19" class="cap">Half a pack left and the month still long? Look after it.
+
+1. Dry spoon only. One wet scoop and the flour clumps.
+
+2. Fold the top down tight, or tip it into a jar with a lid.
+
+3. Keep it off the floor, on a shelf.
+
+4. Keep it away from the steam of the stove.
+
+Small habits add up.
+
+Kamu, kamu, gwe muganda.
+
+What&#x27;s your storage trick? Share it below.
+
+#Jjuuni #MorningMadeAtHome #KitchenTips #Porridge #MilletPorridge #BreakfastAtHome #Kampala #Uganda #Wakiso #MadeInUganda</pre></div>
+<p class="gloss">Gloss, not for posting: Kamu, kamu, gwe muganda = One twig and another make a bundle: small things add up.</p>
+<p class="mix">brand 1 · campaign 1 · category 4 (#KitchenTips #Porridge #MilletPorridge #BreakfastAtHome) · market cultural 4 (#Kampala #Uganda #Wakiso #MadeInUganda)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Carousel frame 1 (photographic): dry spoon</p>
+<div class="cbox"><button class="copy" data-t="c20" aria-label="Copy">Copy</button><pre id="c20" class="vp">Portrait 4:5 photograph, close up at shelf height. A man&#x27;s hand holds a dry wooden spoon over a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it, rolled open on a raised wooden kitchen shelf in a Muyenga, Kampala home, a February midday in the dry season. A folded cotton kitchen towel hangs beside the shelf. Scene light: soft, even midday daylight bouncing off a cream painted wall, no hard shadows. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as clear wall for the headline &quot;Look after your flour.&quot; With text overlay: &quot;Look after your flour.&quot; in Clay Ink #2A1F1A. Without: clean. Tool: a product and flat lay image model.</pre></div>
+<p class="vlab">Carousel frame 2 (photographic): sealed</p>
+<div class="cbox"><button class="copy" data-t="c21" aria-label="Copy">Copy</button><pre id="c21" class="vp">Portrait 4:5 photograph, tight three quarter close up. On the same Muyenga kitchen shelf on a February midday, two hands tip pale brown millet and sorghum flour from a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it into a clear glass jar with a screw lid, the lid waiting beside it. Scene light: soft midday daylight from a window on the right, gentle highlights on the glass. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the bottom 20% as plain shelf edge for &quot;Fold it tight or jar it.&quot; No text overlay in the generated image; type is added in design. Tool: a product and flat lay image model.</pre></div>
+<p class="vlab">Carousel frame 3 (photographic): the shelf</p>
+<div class="cbox"><button class="copy" data-t="c22" aria-label="Copy">Copy</button><pre id="c22" class="vp">Portrait 4:5 photograph, medium shot across the kitchen. A tidy Muyenga, Kampala kitchen on a February midday: the closed glass jar of flour on a raised wooden shelf on the far wall, well away from a two plate gas cooker on the near counter, a saucepan lid resting on it. The floor is clean bare concrete. Scene light: even midday daylight from a window above the shelf, soft shadows. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as clear wall for &quot;Off the floor. Away from steam.&quot; No text overlay in the generated image; type is added in design. Tool: a photoreal people and lifestyle image model.</pre></div>
+</article>
+<article class="card post p3" id="post6">
+<header class="ph"><div class="num">06</div><div><div class="date">Fri 12 Feb · 5:30 PM</div><span class="badge p3">P3 Community</span></div></header>
+<div class="flag">Valentine&#x27;s weekend (Sun 14), framed broadly</div>
+<dl class="meta">
+<dt>Theme</dt><dd>Valentine&#x27;s weekend, love framed broadly: tag the person who made your first cup, a grandmother, a parent, an auntie, or yourself.</dd>
+<dt>Platform</dt><dd>Photo and stories feed: single image feed post plus 2 story frames.</dd>
+<dt>Format</dt><dd>Feed post, single image, 4:5 at 1080 x 1350. Stories: 2 static frames.</dd>
+<dt>Posting time</dt><dd>Friday 12 Feb, 5:30 PM</dd>
+<dt>CTA</dt><dd>Tag the person who made your first cup.</dd>
+</dl>
+<h4>Caption · Photo feed <span class="cnt">57 words · 9 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c23" aria-label="Copy">Copy</button><pre id="c23" class="cap">Before Sunday&#x27;s roses, a different love story.
+
+Somebody made your first cup of porridge. Maybe your grandmother. Maybe your mum or dad. Maybe the auntie who raised you. Maybe you, at 6 AM, for yourself.
+
+That&#x27;s love too. The kind that shows up every morning.
+
+Mwebale nnyo to all of them.
+
+Tag the one who made yours.
+
+#Jjuuni #MorningMadeAtHome #Porridge #UgandanBreakfast #HomeCooking #ValentinesDay #Kampala #Uganda #KampalaLife</pre></div>
+<p class="gloss">Gloss, not for posting: Mwebale nnyo = Thank you very much (to all of them).</p>
+<p class="mix">brand 1 · campaign 1 · category 3 (#Porridge #UgandanBreakfast #HomeCooking) · market cultural 4 (#ValentinesDay #Kampala #Uganda #KampalaLife)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Feed image (photographic)</p>
+<div class="cbox"><button class="copy" data-t="c24" aria-label="Copy">Copy</button><pre id="c24" class="vp">Portrait 4:5 photograph, medium two shot on a verandah, eye level. The verandah of a small brick house in Mpererwe, Kampala, at 7:00 on a February morning in the dry season. A grandmother in her seventies in a patterned cotton busuuti hands a steaming white enamel mug to her granddaughter, late twenties, in a camel work blazer with a bag on her shoulder; both smiling, the grandmother&#x27;s hand still on the mug. A plastic chair, a potted plant, and a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it on a small stool by the door. Scene light: low, golden early sun raking across the verandah from the left, steam backlit. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as clear sky and wall for &quot;That&#x27;s love too.&quot; With text overlay: &quot;That&#x27;s love too.&quot; in Morning Cream #F4EBDD. Without: clean. Tool: a photoreal people and lifestyle image model.</pre></div>
+<h4>Story frames <span class=cnt>static · no hashtags</span></h4><ul class=stories>
+<li>Frame 1 · &quot;Who made your first cup?&quot; · mention sticker &quot;Tag them&quot; · 6 s</li>
+<li>Frame 2 · &quot;That&#x27;s love too.&quot; · no sticker · 4 s</li>
+</ul>
+</article></section>
+<section class="panel" id="w3"><section class="wk"><p class="kick">Mon 15 to Sun 21 Feb</p><h2>Week 3</h2><div class="ctx"><b>Cultural context</b> Senior One reports Monday 15. Tuesday 16 is Archbishop Janani Luwum Day, the 50th anniversary: a quiet day on every channel, and the stockist broadcast moves to Wednesday. Wednesday&#x27;s post is upbeat but not loud. Local reference: Nakasero, Owino, Kalerwe (Post 8); Gayaza Road and Mpererwe (Post 9).</div></section>
+<article class="card post p2" id="post7">
+<header class="ph"><div class="num">07</div><div><div class="date">Mon 15 Feb · 6:00 AM</div><span class="badge p2">P2 Lifestyle</span></div></header>
+<div class="flag">Senior One reporting day</div>
+<dl class="meta">
+<dt>Theme</dt><dd>Senior One reports to secondary school today: the last breakfast at home for a while, from the parent&#x27;s side.</dd>
+<dt>Platform</dt><dd>Photo and stories feed: single image feed post plus 2 story frames.</dd>
+<dt>Format</dt><dd>Feed post, single image, 4:5 at 1080 x 1350. Stories: 2 static frames.</dd>
+<dt>Posting time</dt><dd>Monday 15 Feb, 6:00 AM</dd>
+<dt>CTA</dt><dd>Share with a parent dropping off today.</dd>
+</dl>
+<h4>Caption · Photo feed <span class="cnt">70 words · 9 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c25" aria-label="Copy">Copy</button><pre id="c25" class="cap">The suitcase is packed. The name is on everything. The new shoes still pinch.
+
+Senior One reports today, and for a lot of Kampala homes this is the last breakfast together for a while. So you take it slow. Second cup. One more look.
+
+A strong first day to every S1, and a steady trip home to every parent.
+
+Kale, genda bulungi.
+
+Share this with a parent dropping off today.
+
+#Jjuuni #MorningMadeAtHome #Porridge #UgandanBreakfast #BreakfastAtHome #SeniorOne #BackToSchool #Kampala #Uganda</pre></div>
+<p class="gloss">Gloss, not for posting: Kale, genda bulungi = Okay, go well (to one person).</p>
+<p class="mix">brand 1 · campaign 1 · category 3 (#Porridge #UgandanBreakfast #BreakfastAtHome) · market cultural 4 (#SeniorOne #BackToSchool #Kampala #Uganda)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Feed image (photographic)</p>
+<div class="cbox"><button class="copy" data-t="c26" aria-label="Copy">Copy</button><pre id="c26" class="vp">Portrait 4:5 photograph, medium wide shot across a sitting room table. A sitting room in a family house in Muyenga, Kampala, at 6:15 on a Monday in mid February, the dry season. A thirteen year old girl in a plain maroon jumper and white shirt with no crest sits at the table with a white enamel mug of porridge; her father, in a pressed shirt, refills her mug; her mother stands behind with a hand on her shoulder. By the door, a black metal school suitcase with a painted name that is not legible, and a new mattress rolled and tied. a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it on the table. Scene light: soft dawn light through net curtains on the right, one warm table lamp still on. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as curtain and wall for &quot;Senior One, day one.&quot; No text overlay in the generated image; type is added in design. Tool: a photoreal people and lifestyle image model.</pre></div>
+<h4>Story frames <span class=cnt>static · no hashtags</span></h4><ul class=stories>
+<li>Frame 1 · &quot;Senior One, day one.&quot; · no sticker · 5 s</li>
+<li>Frame 2 · &quot;Send this to a parent.&quot; · share prompt, no sticker · 5 s</li>
+</ul>
+</article>
+<article class="card quiet"><header class="ph"><div class="num qn">—</div><div><div class="date">Tue 16 Feb</div><span class="badge qb">Quiet day</span></div></header><h3>QUIET DAY: Archbishop Janani Luwum Day</h3><p>Public holiday and the 50th anniversary of Archbishop Janani Luwum&#x27;s killing in 1977. Remembrance, reflective, never promotional. Every channel silent: no organic post, paid posts paused for the whole day, no stockist broadcast (this week&#x27;s moves to Wednesday 17 Feb), no hashtags, no product. Not an anchor day, so no post slot moves. Community replies only for customer service, plain, with no product push.</p></article>
+<article class="card post p1" id="post8">
+<header class="ph"><div class="num">08</div><div><div class="date">Wed 17 Feb · 12:30 PM</div><span class="badge p1">P1 Brand / Product</span></div></header>
+<div class="flag">Day after the quiet day: upbeat, not loud</div>
+<dl class="meta">
+<dt>Theme</dt><dd>Where to find Jjuuni: a morning walk through Nakasero, Owino and Kalerwe, plus shops and supermarkets, with both sizes and prices.</dd>
+<dt>Platform</dt><dd>Short video platform (15 s market walk); photo and stories feed (same video as a feed short video).</dd>
+<dt>Format</dt><dd>Short video, 15 s, 9:16 master at 1080 x 1920, 30 fps; 4:5 cut for the feed grid.</dd>
+<dt>Posting time</dt><dd>Wednesday 17 Feb, 12:30 PM</dd>
+<dt>CTA</dt><dd>Comment your market.</dd>
+</dl>
+<h4>Caption · Short video platform <span class="cnt">45 words · 5 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c27" aria-label="Copy">Copy</button><pre id="c27" class="cap">Three markets, one flour.
+
+Nakasero, Owino, Kalerwe: ask for Jjuuni at the flour stalls. Small shop near home? Ask there too. 500 g is UGX 3,500. 1 kg is UGX 6,500.
+
+Gyebale ko to every trader up before us.
+
+Which market is yours? Comment below.
+
+#Jjuuni #MorningMadeAtHome #Kampala #KampalaMarkets #Uganda</pre></div>
+<p class="gloss">Gloss, not for posting: Gyebale ko = Well done for the work (a greeting to someone working).</p>
+<h4>Caption · Photo feed (short video post) <span class="cnt">59 words · 10 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c28" aria-label="Copy">Copy</button><pre id="c28" class="cap">Nakasero at 7. Owino at 8. Kalerwe at 9.
+
+Same flour, three of Kampala&#x27;s busiest markets. Jjuuni millet and sorghum porridge flour sits with the traders who keep this city fed: 500 g at UGX 3,500, 1 kg at UGX 6,500, and in shops and supermarkets too.
+
+Gyebale ko to every one of them.
+
+Tell us your market below.
+
+#Jjuuni #MorningMadeAtHome #Porridge #MilletPorridge #UgandanFood #KampalaEats #Kampala #Uganda #MadeInUganda #KampalaMarkets</pre></div>
+<p class="gloss">Gloss, not for posting: Gyebale ko = Well done for the work.</p>
+<p class="mix">brand 1 · campaign 1 · category 4 (#Porridge #MilletPorridge #UgandanFood #KampalaEats) · market cultural 4 (#Kampala #Uganda #MadeInUganda #KampalaMarkets)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Poster frame and master still (photographic): Owino</p>
+<div class="cbox"><button class="copy" data-t="c29" aria-label="Copy">Copy</button><pre id="c29" class="vp">Vertical 9:16 photograph, medium shot down a narrow market aisle. Inside Owino (St Balikuddembe) market, Kampala, at 8:00 on a weekday morning in February, the dry season. A narrow dry goods aisle stacked with open sacks of grains and flours. A woman trader in her forties in a green apron over a printed dress hands a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it across her stall to a young man in a work shirt, both smiling. Real shoppers pass softly out of focus. Scene light: hard morning sun slicing through gaps in the corrugated iron roof, dust drifting in the beams, deep shade between them. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as the roofline shadow for &quot;Three markets. One flour.&quot; No text overlay in the generated image; type is added in design. Tool: a cinematic editorial image model.</pre></div>
+<h4>Motion brief</h4>
+<div class="cbox"><button class="copy" data-t="c30" aria-label="Copy">Copy</button><pre id="c30" class="mono">MOTION: 15 s · 9:16 master, 4:5 from the same timeline · 120 BPM, original track · route live action, location labels and price cards code drawn on top
+HOOK ON SCREEN (0 to 2 s): A trader&#x27;s hands lift the pack off a stall shelf into a shaft of sun; big type: &quot;Three markets. One flour.&quot;
+BEATS:
+  1.1 | Hands lift the pack into a sun shaft | &quot;Three markets. One flour.&quot; 0.2 to 1.9 s
+  2.1 | Cut to Nakasero produce stalls, morning bustle | label &quot;NAKASERO&quot; 2.1 to 3.6 s
+  3.1 | Cut to the Owino dry goods aisle, the trader smiles | label &quot;OWINO&quot; 4.1 to 5.6 s
+  4.1 | Cut to Kalerwe, a pack handed to a customer | label &quot;KALERWE&quot; 6.1 to 7.6 s
+  5.1 | Customer walks off with the pack in a woven basket | &quot;Or your shop next door.&quot; 8.2 to 10.0 s
+  6.1 | Both real packs land on a wooden crate on the downbeat | stacked &quot;500 g · UGX 3,500&quot; over &quot;1 kg · UGX 6,500&quot; 10.2 to 12.8 s
+  7.3 | Logo lands on the beat over the Owino roofline | &quot;Gyebale ko.&quot; (gloss in brief: Well done for the work) 13.0 to 15.0 s
+SOUND: Original percussion led track at 120 BPM over real market ambience; key effect: a wooden crate thud at 10.0 s.
+SOUND OFF TEST: Three named markets, plus shops, both pack sizes and prices, the brand.
+POSTER FRAME: 4.5 s (Owino, trader smiling)
+BUILD FIRST: The Owino shot, because it carries the poster frame and needs market and trader permission first.
+CHECK BEFORE FINAL: Each market label holds at least 0.8 s settled; every trader on camera has signed consent; the pack is the real asset.</pre></div>
+<h4>Story frames <span class=cnt>static · no hashtags</span></h4><ul class=stories>
+<li>Frame 1 · &quot;Which market is yours?&quot; · poll sticker Nakasero / Owino · 6 s</li>
+<li>Frame 2 · &quot;Kalerwe or your shop?&quot; · poll sticker Kalerwe / My shop · 6 s</li>
+</ul>
+</article>
+<article class="card bc"><header class="ph"><div class="num bcn">B</div><div><div class="date">Wed 17 Feb</div><span class="badge bcb">Stockist broadcast · not a post</span></div></header><h4>Stockist broadcast 3: reporting weeks <span class="cnt">50 words</span></h4><dl class="meta"><dt>Send</dt><dd>Wednesday 17 Feb, 8:00 AM (moved from Tuesday 16, the quiet day)</dd><dt>Image</dt><dd>1:1 crop of Post 8&#x27;s poster frame (the Owino trader), no text.</dd></dl><div class="cbox"><button class="copy" data-t="c31" aria-label="Copy">Copy</button><pre id="c31" class="cap">Gyebale ko, [shop owner&#x27;s name].
+Senior One reported this week and Senior Five reports on Monday, so families are settling into the term. Please count your Jjuuni 500 g and 1 kg packs today and reply with what you need for the next two weeks.
+Mwebale nnyo,
+[Rep name], Jjuuni</pre></div><p class="gloss">Gloss, not for posting: Gyebale ko = Well done for the work. Mwebale nnyo = Thank you very much (respectful).</p></article>
+<article class="card post p3" id="post9">
+<header class="ph"><div class="num">09</div><div><div class="date">Fri 19 Feb · 5:30 PM</div><span class="badge p3">P3 Community</span></div></header>
+<dl class="meta">
+<dt>Theme</dt><dd>Friday reach: the Kampala commute starts at home. Ask followers what time their house wakes to beat the jam on their road.</dd>
+<dt>Platform</dt><dd>Photo and stories feed: single image feed post plus 2 story frames.</dd>
+<dt>Format</dt><dd>Feed post, single image, 4:5 at 1080 x 1350. Stories: 2 static frames.</dd>
+<dt>Posting time</dt><dd>Friday 19 Feb, 5:30 PM (evening commute scroll)</dd>
+<dt>CTA</dt><dd>Comment your road and your wake up time.</dd>
+</dl>
+<h4>Caption · Photo feed <span class="cnt">61 words · 9 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c32" aria-label="Copy">Copy</button><pre id="c32" class="cap">Gayaza Road at 6:45 or Gayaza Road at 7:15? Ask anyone in Mpererwe: that half hour is the whole day.
+
+So the house moves early. Porridge on before the radio news. Cup finished at the door. Boda or taxi from the stage.
+
+What time does your house wake up to beat your road? Give us your road and your time below.
+
+#Jjuuni #MorningMadeAtHome #Porridge #UgandanBreakfast #BreakfastAtHome #Kampala #KampalaTraffic #Uganda #Wakiso</pre></div>
+<p class="mix">brand 1 · campaign 1 · category 3 (#Porridge #UgandanBreakfast #BreakfastAtHome) · market cultural 4 (#Kampala #KampalaTraffic #Uganda #Wakiso)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Feed image (photographic)</p>
+<div class="cbox"><button class="copy" data-t="c33" aria-label="Copy">Copy</button><pre id="c33" class="vp">Portrait 4:5 photograph, medium shot in a doorway, slightly low angle. A row of single room rentals in Mpererwe, Kampala, just off Gayaza Road, at 6:30 on a February weekday in the dry season. A man in his late twenties in a white shirt and dark tie, a laptop bag on his shoulder, drinks the last of his porridge from a white enamel mug standing in his doorway. Inside, a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it on a stool by a small gas ring. In the background, past the row of doors, the edge of Gayaza Road with boda bodas and a white minibus taxi. Scene light: grey blue dawn light turning gold low on the horizon behind the road, headlights still on. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as sky for &quot;What time&#x27;s your alarm?&quot; No text overlay in the generated image; type is added in design. Tool: a photoreal people and lifestyle image model.</pre></div>
+<h4>Story frames <span class=cnt>static · no hashtags</span></h4><ul class=stories>
+<li>Frame 1 · &quot;What time&#x27;s your alarm?&quot; · poll sticker Before 6 / After 6 · 6 s</li>
+<li>Frame 2 · &quot;Name your road.&quot; · question sticker · 6 s</li>
+</ul>
+</article></section>
+<section class="panel" id="w4"><section class="wk"><p class="kick">Mon 22 to Sun 28 Feb</p><h2>Week 4</h2><div class="ctx"><b>Cultural context</b> Senior Five reports Monday 22. Public service salaries are due by the 28th, a Sunday, so Friday 26 is the month end moment: value content with the brief&#x27;s own prices, respectful of those still waiting on pay. Local reference: Namasuba and Entebbe Road (Post 10).</div></section>
+<article class="card post p2" id="post10">
+<header class="ph"><div class="num">10</div><div><div class="date">Mon 22 Feb · 6:00 AM</div><span class="badge p2">P2 Lifestyle</span></div></header>
+<div class="flag">Senior Five reporting day</div>
+<dl class="meta">
+<dt>Theme</dt><dd>Last week of the month: a solo morning in one room in Namasuba. Living alone, the morning is yours to make, and that is worth doing well.</dd>
+<dt>Platform</dt><dd>Photo and stories feed: single image feed post.</dd>
+<dt>Format</dt><dd>Feed post, single image, 4:5 at 1080 x 1350.</dd>
+<dt>Posting time</dt><dd>Monday 22 Feb, 6:00 AM</dd>
+<dt>CTA</dt><dd>Living alone? Show us your one cup set up in the comments.</dd>
+</dl>
+<h4>Caption · Photo feed <span class="cnt">54 words · 9 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c34" aria-label="Copy">Copy</button><pre id="c34" class="cap">Nobody&#x27;s calling you to breakfast. Make it anyway.
+
+One room in Namasuba. One small saucepan. One cup, stirred while the radio warms up and the taxis start on Entebbe Road.
+
+Living alone means the morning is yours. Make it a good one.
+
+Wasuze otya?
+
+Living alone? Show us your one cup set up below.
+
+#Jjuuni #MorningMadeAtHome #Porridge #BreakfastAtHome #HomeCooking #Kampala #Wakiso #Uganda #KampalaLife</pre></div>
+<p class="gloss">Gloss, not for posting: Wasuze otya? = Good morning (literally: how did you sleep? to one person).</p>
+<p class="mix">brand 1 · campaign 1 · category 3 (#Porridge #BreakfastAtHome #HomeCooking) · market cultural 4 (#Kampala #Wakiso #Uganda #KampalaLife)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Feed image (photographic)</p>
+<div class="cbox"><button class="copy" data-t="c35" aria-label="Copy">Copy</button><pre id="c35" class="vp">Portrait 4:5 photograph, medium close shot, eye level, from inside the room. A neat single room rental in Namasuba, Wakiso, on Entebbe Road, at 6:05 on a February Monday in the dry season. A woman in her mid twenties in a pressed grey work blouse sits on the edge of her made bed with a white enamel mug of porridge in both hands; a small saucepan cools on a single gas ring on a low table, a small radio beside it. Through the open window, Entebbe Road with a line of white minibus taxis and their headlights. a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it on the table. Scene light: cool blue window light at dawn on her face, a warm reading lamp behind her. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as wall and window frame for &quot;Make it anyway.&quot; No text overlay in the generated image; type is added in design. Tool: a photoreal people and lifestyle image model.</pre></div>
+</article>
+<article class="card bc"><header class="ph"><div class="num bcn">B</div><div><div class="date">Tue 23 Feb</div><span class="badge bcb">Stockist broadcast · not a post</span></div></header><h4>Stockist broadcast 4: month end <span class="cnt">55 words</span></h4><dl class="meta"><dt>Send</dt><dd>Tuesday 23 Feb, 8:00 AM</dd><dt>Image</dt><dd>1:1 crop of Post 12&#x27;s poster frame (the three packs), with the line &quot;1 kg: UGX 6,500&quot; added in design.</dd></dl><div class="cbox"><button class="copy" data-t="c36" aria-label="Copy">Copy</button><pre id="c36" class="cap">Gyebale ko, [shop owner&#x27;s name].
+Month end is this weekend. On Friday we&#x27;re telling customers that one 1 kg pack (UGX 6,500) costs less than two 500 g packs (UGX 7,000). Please make sure the 1 kg is on your shelf for the weekend.
+Reply with how many you need.
+Mwebale nnyo,
+[Rep name], Jjuuni</pre></div><p class="gloss">Gloss, not for posting: Gyebale ko = Well done for the work. Mwebale nnyo = Thank you very much (respectful).</p></article>
+<article class="card post p3" id="post11">
+<header class="ph"><div class="num">11</div><div><div class="date">Wed 24 Feb · 5:30 PM</div><span class="badge p3">P3 Community</span></div></header>
+<dl class="meta">
+<dt>Theme</dt><dd>The month&#x27;s user generated content call: show us your cup with #MorningMadeAtHome; we ask before we share, then repost favourites in the first week of March.</dd>
+<dt>Platform</dt><dd>Short video platform (10 s); photo and stories feed (same video as a feed short video).</dd>
+<dt>Format</dt><dd>Short video, 10 s, 9:16 master at 1080 x 1920, 30 fps; 1:1 cut for the feed grid.</dd>
+<dt>Posting time</dt><dd>Wednesday 24 Feb, 5:30 PM</dd>
+<dt>CTA</dt><dd>Post your cup with the tag and tag us.</dd>
+</dl>
+<h4>Caption · Short video platform <span class="cnt">40 words · 5 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c37" aria-label="Copy">Copy</button><pre id="c37" class="cap">Show us your cup.
+
+Enamel mug, flask cap, the chipped one you&#x27;ll never throw away. Film your morning pot in 10 seconds, post it with #MorningMadeAtHome and tag us. We&#x27;ll ask first, then share our favourites next week.
+
+Who&#x27;s first?
+
+#Jjuuni #MorningMadeAtHome #Kampala #Uganda #UgandanFood</pre></div>
+<h4>Caption · Photo feed (short video post) <span class="cnt">61 words · 10 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c38" aria-label="Copy">Copy</button><pre id="c38" class="cap">Your cup, your kitchen, your 6 AM. Show us.
+
+Film your morning pot or snap your cup, post it with #MorningMadeAtHome and tag @[Jjuuni handle]. Enamel mug, flask cap, the chipped one you refuse to throw away: all welcome. We&#x27;ll ask before we share, then repost our favourites in the first week of March.
+
+Mwebale nnyo.
+
+Who&#x27;s first? Post yours today.
+
+#Jjuuni #MorningMadeAtHome #Porridge #UgandanBreakfast #UgandanFood #HomeCooking #Kampala #Uganda #Wakiso #KampalaLife</pre></div>
+<p class="gloss">Gloss, not for posting: Mwebale nnyo = Thank you very much (to all of you).</p>
+<p class="mix">brand 1 · campaign 1 · category 4 (#Porridge #UgandanBreakfast #UgandanFood #HomeCooking) · market cultural 4 (#Kampala #Uganda #Wakiso #KampalaLife)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Poster frame and master still (photographic)</p>
+<div class="cbox"><button class="copy" data-t="c39" aria-label="Copy">Copy</button><pre id="c39" class="vp">Vertical 9:16 photograph, tight overhead of hands and cups. Four pairs of hands from four different homes in Kampala and Wakiso, each holding a different cup of millet and sorghum porridge toward the lens on a February morning in the dry season: a chipped white enamel mug, a red plastic flask cap, a green tin cup, a plain glass. Arranged in a 2 by 2 grid in design, each square its own home surface: wooden table, concrete step, tiled counter, woven mat. No pack in frame. Scene light: each square its own early morning light: warm window sun, soft doorway shade, cool blue dawn, warm lamp; steam visible in all four. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the bottom 20% as a Sorghum Red #8C2F1B band for &quot;Show us your cup.&quot; No text overlay in the generated image; type is added in design. Tool: a photoreal people and lifestyle image model.</pre></div>
+<h4>Motion brief</h4>
+<div class="cbox"><button class="copy" data-t="c40" aria-label="Copy">Copy</button><pre id="c40" class="mono">MOTION: 10 s · 9:16 master, 1:1 from the same timeline · 120 BPM, original track · route edit: four phone style clips shot by the brand as a template, cut on the beat, type code drawn
+HOOK ON SCREEN (0 to 2 s): A chipped enamel mug lifted straight into the lens, steam on it; big type: &quot;Show us your cup.&quot;
+BEATS:
+  1.1 | Chipped enamel mug lifts into lens | &quot;Show us your cup.&quot; 0.2 to 1.8 s
+  2.1 | Cut: flask cap of porridge on a concrete step | no text
+  2.3 | Cut: green tin cup on a woven mat | no text
+  3.1 | Cut: glass of porridge on a tiled counter | &quot;10 seconds. Your morning.&quot; 4.2 to 5.8 s
+  4.1 | All four snap into a 2 by 2 grid on the downbeat | &quot;#MorningMadeAtHome&quot; 6.2 to 8.0 s
+  5.1 | Logo lands on the beat | &quot;Tag us.&quot; 8.2 to 10.0 s
+SOUND: Original upbeat percussion loop at 120 BPM; key effect: a camera shutter click on each cut.
+SOUND OFF TEST: The ask (show us your cup), the tag and the brand are all on screen.
+POSTER FRAME: 6.5 s (the 2 by 2 grid)
+BUILD FIRST: The 2 by 2 grid end frame, because it is the poster and the template followers copy.
+CHECK BEFORE FINAL: The hashtag card holds its full 1.8 s; the 1:1 restack keeps all four cups in frame; cuts land on the beat.</pre></div>
+</article>
+<article class="card post p1" id="post12">
+<header class="ph"><div class="num">12</div><div><div class="date">Fri 26 Feb · 5:30 PM</div><span class="badge p1">P1 Brand / Product</span></div></header>
+<div class="flag">Month end, payday weekend</div>
+<dl class="meta">
+<dt>Theme</dt><dd>Month end, with public service pay due by Sunday 28: the 1 kg pack makes the case with the brief&#x27;s own prices.</dd>
+<dt>Platform</dt><dd>Short video platform (10 s kinetic type); photo and stories feed (same video as a feed short video, plus 3 story frames).</dd>
+<dt>Format</dt><dd>Short video, 10 s, 9:16 master at 1080 x 1920, 30 fps; 4:5 cut for the feed grid. Stories: 3 static frames.</dd>
+<dt>Posting time</dt><dd>Friday 26 Feb, 5:30 PM</dd>
+<dt>CTA</dt><dd>Comment which size lives in your kitchen.</dd>
+</dl>
+<h4>Caption · Short video platform <span class="cnt">46 words · 5 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c41" aria-label="Copy">Copy</button><pre id="c41" class="cap">Month end maths.
+
+Two 500 g packs: UGX 7,000. One 1 kg pack: UGX 6,500. Same flour, and UGX 500 stays with you for the boda.
+
+Payday weekend? Pick up the 1 kg. Not yet? The 500 g has your back.
+
+Which one&#x27;s yours? Comment below.
+
+#Jjuuni #MorningMadeAtHome #Kampala #Uganda #MonthEnd</pre></div>
+<h4>Caption · Photo feed (short video post) <span class="cnt">62 words · 10 tags</span></h4>
+<div class="cbox"><button class="copy" data-t="c42" aria-label="Copy">Copy</button><pre id="c42" class="cap">Month end maths, Kampala style.
+
+Two 500 g packs: UGX 7,000. One 1 kg pack: UGX 6,500. Same Jjuuni millet and sorghum porridge flour. UGX 500 stays with you.
+
+If payday has landed, pick up the 1 kg at your shop or supermarket. If it hasn&#x27;t yet, the 500 g has your back.
+
+Which size lives in your kitchen? Tell us below.
+
+#Jjuuni #MorningMadeAtHome #Porridge #MilletPorridge #SorghumPorridge #UgandanFood #Kampala #Uganda #MadeInUganda #MonthEnd</pre></div>
+<p class="mix">brand 1 · campaign 1 · category 4 (#Porridge #MilletPorridge #SorghumPorridge #UgandanFood) · market cultural 4 (#Kampala #Uganda #MadeInUganda #MonthEnd)</p>
+<h4>Visual direction</h4>
+<p class="vlab">Poster frame and master still (product photograph)</p>
+<div class="cbox"><button class="copy" data-t="c43" aria-label="Copy">Copy</button><pre id="c43" class="vp">Vertical 9:16 photograph, straight on product shot at counter height. The wooden counter of a small neighbourhood shop in Bwaise, Kampala, at 5:00 on a late February afternoon in the dry season. Left: two small versions of a plain stand up pouch shape in Sorghum Red #8C2F1B with a Millet Gold #D9A441 band, a smooth blank cream label panel and no lettering or logo anywhere on it. Right: one larger version of the same pouch. Behind, softly out of focus, shelves of sugar, salt, tea leaves and tinned food, and the shop&#x27;s open front onto a dusty street. Scene light: warm low afternoon sun through the open shop front from behind, a soft rim light on the packs, the counter in gentle shade. Feed look palette: Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A. Grade: warm neutral white balance, medium contrast with a soft roll off in the highlights, fine 35mm film grain, shadows lifted a touch into warm brown, skin tones rich and true on dark complexions with no orange or grey cast, all colours slightly muted except the red and the gold. Text zone: keep the top 22% as soft shelf blur for the maths line and the bottom 20% as counter for prices. No soap, cleaner or medicine anywhere in frame. No text overlay in the generated image; type is added in design. Tool: a product and flat lay image model.</pre></div>
+<h4>Motion brief</h4>
+<div class="cbox"><button class="copy" data-t="c44" aria-label="Copy">Copy</button><pre id="c44" class="mono">MOTION: 10 s · 9:16 master, 4:5 from the same timeline · 120 BPM, original track · route code drawn kinetic type over the approved still, real pack cut outs
+HOOK ON SCREEN (0 to 2 s): Big type over the shop counter: &quot;Month end maths.&quot;
+BEATS:
+  1.1 | Slow push in on the shop counter still | &quot;Month end maths.&quot; 0.2 to 1.8 s
+  2.1 | Two real 500 g packs slide in from the left on the downbeat | &quot;2 x 500 g = UGX 7,000&quot; 2.2 to 4.0 s
+  3.1 | The real 1 kg pack slams in from the right on the downbeat | &quot;1 kg = UGX 6,500&quot; 4.2 to 6.0 s
+  4.1 | 500 g packs dim; the 1 kg holds | &quot;UGX 500 stays with you.&quot; 6.2 to 8.0 s
+  5.1 | Logo lockup lands on the beat; push continues | &quot;Morning made at home.&quot; 8.2 to 10.0 s
+SOUND: Original warm bass and hand drum loop at 120 BPM; key effect: a single coin clink at 6.0 s.
+SOUND OFF TEST: Both prices, the UGX 500 difference and the brand read clearly muted.
+POSTER FRAME: 5.0 s (all three packs, the 1 kg price up)
+BUILD FIRST: The 9:16 type build, because the maths has to read on a phone before anything else.
+CHECK BEFORE FINAL: Each sum holds its full 1.8 s; prices match the brief exactly; the pack cut outs are the real packs.</pre></div>
+<h4>Story frames <span class=cnt>static · no hashtags</span></h4><ul class=stories>
+<li>Frame 1 · &quot;Month end maths.&quot; · no sticker · 4 s</li>
+<li>Frame 2 · &quot;1 kg: UGX 6,500&quot; · no sticker · 5 s</li>
+<li>Frame 3 · &quot;Which size is yours?&quot; · poll sticker 500 g / 1 kg · 6 s</li>
+</ul>
+</article></section>
+<section class="panel" id="tags"><div class="card"><h3>Hashtag master list</h3><h4>Brand (1 on every caption)</h4><div class="cbox"><button class="copy" data-t="c45" aria-label="Copy">Copy</button><pre id="c45" class="cap">#Jjuuni</pre></div><h4>Campaign (1 on every caption)</h4><div class="cbox"><button class="copy" data-t="c46" aria-label="Copy">Copy</button><pre id="c46" class="cap">#MorningMadeAtHome</pre></div><h4>Category (rotate 3 to 4 on feed)</h4><div class="cbox"><button class="copy" data-t="c47" aria-label="Copy">Copy</button><pre id="c47" class="cap">#Porridge #MilletPorridge #SorghumPorridge #UgandanBreakfast #UgandanFood #BreakfastAtHome #HomeCooking #HowToCook #KitchenTips #KampalaEats #Chapati</pre></div><h4>Market cultural (rotate 3 to 5 on feed)</h4><div class="cbox"><button class="copy" data-t="c48" aria-label="Copy">Copy</button><pre id="c48" class="cap">#Kampala #Uganda #Wakiso #KampalaLife #MadeInUganda #KampalaMarkets #KampalaTraffic #MonthEnd</pre></div><h4>Moment tags (count as market cultural, use only on their date)</h4><div class="cbox"><button class="copy" data-t="c49" aria-label="Copy">Copy</button><pre id="c49" class="cap">#TermOne (1 Feb) · #RamadanKareem #Ramadan2027 (8 Feb) · #ValentinesDay (12 Feb) · #SeniorOne #BackToSchool (15 Feb)</pre></div><h4>Short video platform (4 to 6)</h4><div class="cbox"><button class="copy" data-t="c50" aria-label="Copy">Copy</button><pre id="c50" class="cap">#Jjuuni #MorningMadeAtHome plus 2 to 4 of #Kampala #Uganda #UgandanFood #KampalaMarkets #PorridgeHack #TermOne #MonthEnd; swap in a live local trending tag on the day</pre></div><h4>Never use</h4><div class="cbox"><button class="copy" data-t="c51" aria-label="Copy">Copy</button><pre id="c51" class="cap">Kenyan or Tanzanian tags (#Kenya254, #NairobiLife, #Bongo and the like), Swahili openers, Sheng.</pre></div></div></section>
+<section class="panel" id="prio"><div class="card"><h3>Brief these five first</h3><ol class="prio"><li><a href="#post1" data-goto="post1">Post 1 · Mon 1 Feb · Term I hero video</a><br><span>Campaign hero and the term opening moment; its still is reused in broadcast 1.</span></li><li><a href="#post8" data-goto="post8">Post 8 · Wed 17 Feb · Three markets video</a><br><span>Needs market and trader permissions and a three location shoot, so it has the longest lead time.</span></li><li><a href="#post4" data-goto="post4">Post 4 · Mon 8 Feb · Ramadan suhoor still</a><br><span>Cultural moment with a date that may move; have it ready a week early.</span></li><li><a href="#post6" data-goto="post6">Post 6 · Fri 12 Feb · Valentine&#x27;s grandmother still</a><br><span>Friday reach plus Valentine&#x27;s weekend: the month&#x27;s most shareable image.</span></li><li><a href="#post12" data-goto="post12">Post 12 · Fri 26 Feb · Month end maths</a><br><span>End of week, payday weekend, and the only price comparison; also feeds broadcast 4.</span></li></ol></div></section>
+<section class="panel" id="open"><div class="card"><h3>Open items</h3><p class="note">Questions for you before anything is scheduled.</p><ol class="open"><li>Brand colours: the feed look palette (Sorghum Red #8C2F1B, Millet Gold #D9A441, Morning Cream #F4EBDD, Clay Ink #2A1F1A, Leaf Green #4F6B3A) is proposed. Can you send Jjuuni&#x27;s real colours, or approve these?</li><li>Pack: is Jjuuni packed in a stand up pouch? Every prompt draws a blank pouch in the proposed colours as a stand in for the real pack, which is placed in design.</li><li>Image tools: which image models does your team use? Prompts name the tool by type (photoreal people and lifestyle; product and flat lay; cinematic editorial).</li><li>Cooking method (Post 2, carousel and video; Post 1 motion beat 2.1 shows the paste going in): does the cold water paste method match the instructions on your pack? If your pack says otherwise, we will change Post 2 to match.</li><li>Prices: are UGX 3,500 (500 g) and UGX 6,500 (1 kg) the shelf price in every shop, supermarket and market for all of February? They appear in Posts 1, 8 and 12, stories for Posts 1 and 12, and all four broadcasts. If prices vary, we will add &quot;recommended price&quot;.</li><li>Price comparison line &quot;UGX 500 stays with you&quot; (two 500 g packs at UGX 7,000 against one 1 kg at UGX 6,500): approve? It appears in Post 12 (both captions, motion beat 4.1, story frame 2 shows the 1 kg price) and broadcast 4.</li><li>Campaign line and tag: approve #MorningMadeAtHome and &quot;Morning made at home&quot;? They appear in every caption&#x27;s hashtags, Post 1 (motion beat 5.1), Post 11 (both captions, motion beat 4.1, poster band) and Post 12 (motion beat 5.1). Is anyone else already using the tag?</li><li>Luganda lines: can a native Luganda writer check these before posting? &quot;Kale, tugende&quot; (Post 1 captions and video end card), &quot;Mwebale nnyo&quot; (Posts 2, 4, 6, 11 and all broadcasts), &quot;Kamu, kamu, gwe muganda&quot; (Post 5), &quot;Gyebale ko&quot; (Post 8 captions and end card, all broadcasts), &quot;Kale, genda bulungi&quot; (Post 7), &quot;Wasuze otya?&quot; (Post 10).</li><li>Which word do your buyers use for porridge in Luganda? We kept porridge in English everywhere until you confirm it.</li><li>Ramadan: Post 4 is set for Monday 8 Feb at 7:20 PM, the expected start. If the Uganda Muslim Supreme Council announces Wednesday 10, may we move it to Tuesday 9 at 7:20 PM?</li><li>UCE results: the 2026 results date is not yet announced (last year&#x27;s came out on Friday 13 Feb 2026). If they land in February, do you want a post that week?</li><li>Term dates: we took Term I (1 Feb to 30 Apr), Senior One reporting (15 Feb) and Senior Five reporting (22 Feb) from Pulse Uganda, Nile Post and Campus Bee (1 Dec 2026). The ministry&#x27;s own circular did not appear on its news page. Can you confirm from the circular?</li><li>Markets (Post 8): can you get filming permission at Nakasero, Owino and Kalerwe, and signed consent from the traders we film? Do all three markets carry both sizes?</li><li>Social handle: what is Jjuuni&#x27;s handle for Post 11 (@[Jjuuni handle])?</li><li>Reposting (Post 11): is it fine to repost followers&#x27; clips once each person says yes? The brief gives no prize, so none is offered.</li><li>Broadcasts: who is the rep who signs each message ([Rep name]), and does the stockist list cover shops, supermarket buyers and market traders alike?</li><li>Power cuts: the latest Kampala outage reports we could read are from 11 and 23 Nov 2026, with nothing from the last 14 days. Are outages still hitting your customers? Until you tell us, no scene relies on an electric cooker and no copy mentions power.</li><li>Charcoal: the only reports on the charcoal crackdown and prices we could open are from mid October 2026, too old to state as current fact. Do your customers still cook mostly on charcoal? Until you say, every scene uses a gas ring and no copy mentions fuel prices.</li><li>Paid posts: which posts will be boosted? Paid must pause all day on Tuesday 16 Feb.</li></ol></div></section>
+</main><script>
+const tabs=[...document.querySelectorAll('nav button')];
+function show(id){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.p===id));
+document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===id));window.scrollTo(0,0)}
+tabs.forEach(b=>b.onclick=()=>show(b.dataset.p));
+document.querySelectorAll('[data-goto]').forEach(a=>a.onclick=ev=>{ev.preventDefault();const t=document.getElementById(a.dataset.goto);
+show(t.closest('.panel').id);t.scrollIntoView({behavior:'smooth'})});
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.t).innerText;
+try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1400)});
+</script></body></html>
