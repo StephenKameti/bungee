@@ -57,7 +57,7 @@ Read the brief or conversation before asking. Extract what you can, then request
 
 Every calendar is built on the 4-Pillar model. Assign each post a pillar before writing.
 
-Three hard rules: Pillar 1 at most 30% of posts, no pillar above 40%, and at least 1 community post a week. The brand type table below is a target to get close to, not a rule. When they clash, the hard rules win: round Pillar 1 down, and give each spare slot to the pillar furthest under its target. The weekly community posts are never moved. Count in posts, not percent. When the weekly community posts take Community over its target, the extra comes out of Lifestyle first. In a month of 12 or more posts, Education keeps at least 2. At 3 posts a week the weekly community post alone puts Community near 33%, which is correct.
+Three hard rules: Pillar 1 at most 30% of posts, no pillar above 40%, and at least 1 community post a week. The brand type table below is a target to get close to, not a rule. Work in whole posts, in this order. 1. One Community post a week. 2. Pillar 1 is its target share times the post count, rounded down, and never above 30%. 3. In a month of 12 or more posts, Education gets at least 2. 4. Give each post left, one at a time, to the pillar furthest under its target in posts; on a tie, Lifestyle first. 5. Check no pillar is above 40%. At 3 posts a week Community lands near 33%, which is correct.
 
 Weeks run Monday to Sunday. A part week of three days or fewer at either end of the month joins the week next to it.
 
@@ -94,9 +94,9 @@ Load the moments file for the markets in the brief: global moments plus the mark
 
 Sensitive moments, remembrance days, disaster anniversaries, election dates, protest anniversaries, are always a rule, not a suggestion: no promotional content on those dates in that market. A national date applies across the market. A regional date applies when the calendar's cities sit in that region; elsewhere note it in the overview, keep that day's post free of price pushes and jokes about the event, and do not make it a quiet day. Check the market module and the brief for these dates before scheduling, and when in doubt, ask or research rather than guess.
 
-**Official calendars.** Before planning, search for the target year's school calendar and public holiday list by name, with the year in the query, on the ministry site and two national news sites. Write 'not yet published' only after those searches, and name them under Open items. When a school term opens, or a major exam or reporting date falls, in the target month, it is a key moment for the week it falls in.
+**Official calendars.** Before planning, search for the target year's school calendar and public holiday list by name, with the year in the query, on the ministry site and two national news sites. Write 'not yet published' only after those searches, and name them under Open items. When a school term opens, or a major exam or reporting date falls, in the target month, it is a key moment for the week it falls in. When a placement or reporting date in the month depends on exam results, the results come before it: date them as before that day, not as maybe this month.
 
-**Sensitive subjects.** Check each city in the brief for a live problem that touches how the product is bought, used or pictured: water, power, fuel, floods, prices, safety. For each subject, open and read at least two reports from the last 60 days across the brief's cities, one of them from the last 14 days, and search once for any announced end, change or relief date. A headline is not a source: a phrase found only in a headline stays out of the calendar. Put the facts and their date in the overview, set the affected scenes elsewhere, never joke about it, and write one holding reply. If a source will not open, list the point under Open items and do not state it as fact.
+**Sensitive subjects.** Search each of the six subjects for each city in the brief, for a live problem that touches how the product is bought, used or pictured: water, power, fuel, floods, prices, safety. For each subject, open and read at least two reports from the last 60 days across the brief's cities, one of them from the last 14 days, and search once for any announced end, change or relief date. Run that search last, with the subject, the city and the current month and year in the query, and open the three newest results. Report the newest official statement, not the first end date you find. Write every live fact with its date ('as of 14 Dec'), never as true for the target month. Write the holding reply so it stays true if the problem ends or grows before the post date: no rota, no end date, no number in it. When the problem touches how the product is used (a cleaner mixed with tap water where tap water is the problem), keep that use out of scenes set in the affected city and ask about the claim under Open items. A headline is not a source: a phrase found only in a headline stays out of the calendar. Put the facts and their date in the overview, set the affected scenes elsewhere, never joke about it, and write one holding reply. If a source will not open, list the point under Open items and do not state it as fact. When no report from the last 14 days exists, treat the point like a source that will not open: keep it out of the copy, keep the scenes clear of it and ask about it under Open items. A subject may be skipped only with a one line reason in the overview, such as the dry season for floods.
 
 **Quiet days.** On a sensitive date, or a day of worship the market keeps solemn (Good Friday, a remembrance day, a national day of mourning), post nothing promotional and pause paid posts. Either leave the day silent or post one plain line with no product, no CTA and no hashtags, and move the anchor slot to the nearest suitable day. The anchor day and CTA rules do not apply to a quiet day. When the quiet day is not an anchor day, no slot moves; still pause paid posts and broadcasts that day. Show it in the calendar as a quiet day, so nobody fills the gap.
 
@@ -132,7 +132,9 @@ VISUAL DIRECTION:
 shot type, subject, place, season and time of day, this scene's own
 light, the feed look palette written out with hex, the feed look
 grade, the text zone as a percent of the frame, and the tool. Never
-"as post 3" or "same scene".]
+"as post 3" or "same scene". When a prompt names a clock time, its
+light matches the real sun in that city on that date. Look up sunrise
+and sunset once for the month and put them in the overview.]
 [A carousel gets one full prompt for each photographic frame; frames
 that are type only get a design spec in words with the hex values.
 A broadcast image is either a named crop of this post's own asset or
@@ -185,7 +187,10 @@ Structure: Hook → Story or context → CTA → Hashtags (last line)
 Hashtag count: 8 to 12, also for a short video posted here. Mix: brand (1),
                campaign (1 to 2), category (3 to 4), market cultural (3 to 5).
                A tag for a holiday, match or faith date counts as
-               market cultural. Count all four on every feed caption
+               market cultural. A city, neighbourhood or national
+               pride tag counts as market cultural; a food, dish or
+               method tag counts as category. Use one classification
+               all month and print the mix under each caption. Count all four on every feed caption
                before delivering.
                None on stories.
 Language: Match brand register, formal for upper income tiers,
@@ -269,7 +274,7 @@ These rules apply across all platforms and all brands:
 **Always:**
 - Write the caption aloud before finalising, if it sounds like a press release, rewrite it
 - Include one specific local reference per week (a neighbourhood, a food, a cultural habit, a known moment), sourced from the market module or research, never invented
-- Any road, market or neighbourhood named in a caption matches the place in that post's own picture, and is one the person shown would really use
+- Any road, market or neighbourhood named in a caption matches the place in that post's own picture, and is one the person shown would really use. A line that says where to buy (a market, a shop type or a stockist the brief names) is exempt: it may name places the picture does not show
 - End every caption with a clear CTA, even soft ones ("Drop your answer below" counts), except on a quiet day (Step 3)
 - Use the correct language register for the market: formal use of the market's official or business language for premium and B2B, the market's own mass-market colloquial blend for FMCG, and the market's youth code-switch register for youth-first brands. For example, in Kenya this is formal English for premium, Swahili-inflected English for FMCG mass market, and Sheng for youth brands; in the Philippines the equivalent pattern is formal English for premium, Taglish for FMCG mass market, and youth-coined slang for youth brands.
 
@@ -278,6 +283,8 @@ These rules apply across all platforms and all brands:
 - Example, Kenya (Swahili): common openers that work: "Saa hii...", "Ukweli ni...", "Mama anajua...", "Wakati wa..."
 - Example, a different market, Mexico City (Mexican Spanish): common openers that work: "La neta es...", "Aquí entre nos...", "Ya sabes que..."
 - Never mix languages mid-sentence unless the brand is explicitly built on a code-switch register
+- A local line addressed to many people takes the plural form; addressed to one, the singular. Check every greeting, thanks and farewell for who it speaks to.
+- A local greeting or thanks is its own sentence. Never run English on after it in the same sentence: 'Gyebale ko to every trader' becomes 'Gyebale ko. This one is for every trader up before us.'
 
 ---
 
@@ -287,11 +294,13 @@ These rules apply across all platforms and all brands:
 
 Structure:
 1. **Calendar overview**, brand, month, platform(s), total post count, pillar split, key cultural moments flagged, quiet days, dates still to confirm, and the feed look: four or five hex colours (from the brand, or proposed and marked proposed), one grade (colour, contrast, grain and skin tone, with no light source and no time of day in it), one type zone rule. Every visual prompt writes the feed look out in full, so the month hangs together as one grid, and states its own scene light, so a dusk, lamp lit or midday scene never contradicts the grade
-2. **Week by week breakdown**, each week as a section with its cultural context note; posts, broadcasts and quiet days in strict date order
+2. **Week by week breakdown**, each week as a section with its cultural context note; posts, broadcasts and quiet days in strict date and time order, the earlier send first on a shared day. A broadcast that falls on a quiet day moves to the next working day
 3. **Per-post entries**, all six components, every post
 4. **Hashtag master list**, brand hashtags + category hashtags + this market's own cultural hashtags to rotate
 5. **Image production priority**, which 5 posts to brief to the designer first (usually the highest-reach moments: end-of-week posts, cultural moment posts, campaign hero posts)
 6. **Open items**, every placeholder price, unconfirmed date, prize or claim the client must confirm, written as a question to the client, never as a note about the research. When a line may be pulled (a claim, a campaign line), list every caption, hashtag, line on screen and broadcast that carries it, found by searching the calendar
+
+Never name the skill's own files or modules in the deliverable.
 
 ### Visual format
 Deliver one self contained HTML file:
