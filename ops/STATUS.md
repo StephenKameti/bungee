@@ -2,6 +2,16 @@
 
 Newest first. One entry per check in.
 
+## Mon 14 Dec 2026
+
+* Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Thursday. No store emails in Gmail. PLAN.md was not approved by Fri 11 Dec, so a Tue 9 Mar Studio launch is off. Next window: approve by Fri 15 Jan and Studio launches Tue 30 Mar.
+* This is week 10 (14 to 20 Dec), the last week before the holiday pause (21 Dec to 3 Jan). Week 9 set to Slipped in the roadmap, week 10 to In progress. My week 10 actions (CC15 billing, CC16 marketing site) wait on PLAN.md.
+* Social Content Calendar Builder, third run by fresh runners on both saved briefs, scored by a separate reviewer. Cántaro (Mexico): Yes, a creative director would send it unchanged. Both 10 Dec blockers are gone: the water crisis is handled with care and no cleaner sits near food. Jjuuni (Kampala): No, by one edit. It said the 2027 school term dates were not out, so it missed the first school morning. Eight fixes applied: search official calendars by name, read a recent report and any end date for live subjects, never send buyers to the pack for an unconfirmed fact, open items written as questions, a hashtag mix check, Education keeps two posts, campaign lines rewritten locally, and a place in a caption matches its picture. Results in `ops/tests/social-content-calendar-builder/2026-12-14/`. Zips rebuilt. Merged to main.
+* `launch/jan-12` refreshed with today's main and pushed. Not merged: it needs your yes to Moments at USD 29 for launch week. With the pause, the store has to be set up this week or 4 to 8 Jan.
+* Today's Monday post (`ops/launch/monday-posts/2026-12-14.md`) ends in a missing store link. Hold it.
+* Checks: site build passes (same four blockers: policy blanks, checkout links, email list link), posts check passes.
+* Next: Thursday, a fourth Jjuuni run to prove the eight fixes. Merge `launch/jan-12` the moment you say yes. CC2 the day PLAN.md is approved.
+
 ## Thu 10 Dec 2026
 
 * Nothing new from you in the roadmap, the Decisions table, its comments or the repo since Monday. No store emails in Gmail. Week 9 stays In progress in the roadmap. My Studio actions (CC11, CC13, CC14) still wait on PLAN.md.
